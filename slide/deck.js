@@ -18,7 +18,7 @@ function show(i, s = 0) {
   });
   steps(i).forEach((el, n) => el.classList.toggle('is-shown', n < s));
   if (changed) {
-    slides[i].querySelectorAll('.slot video').forEach(v => v.play().catch(() => {}));
+    slides[i].querySelectorAll('.slot video, .gallery video').forEach(v => v.play().catch(() => {}));
   }
   fill.style.transform = `scaleX(${(i + 1) / slides.length})`;
   count.textContent = `${i + 1}/${slides.length}`;

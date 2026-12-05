@@ -10,11 +10,10 @@ Drop files here with these names. A slide shows its placeholder label until the 
 | scene-ai-tool.png, scene-ai-clip.mp4 | 7 AI in CapCut |
 | scene-3-tool.png, scene-3-clip.mp4 | 8 Hyperframe 100% |
 | hyperframe-catalog.mp4 | 9 (screen recording of the catalog; the "copied prompt" box is an overlay added during recording) |
-| type-graphic.mp4 | 13 Vector based |
-| type-generated.mp4 | 14 Raster based |
-| casestudy-before.mp4, casestudy-after.mp4 | 15 |
+| hook-motion-1 to 5 | 13 Vector based gallery |
+| hook-ai-2 to 5, type-generated.mp4 | 14 Raster based gallery |
 | qr-zip.png | 16 Demo |
-| qr-instagram.png, qr-web.png | 17 (generated) |
+| qr-instagram.png, qr-facebook.png | 17 (generated) |
 
 Controls: keyboard arrows or the on-screen arrow buttons to move, F fullscreen, H hide controls. Print to PDF gives one 1920x1080 page per slide.
 
@@ -29,7 +28,6 @@ Links also show inside each empty slot.
 | scene-ai-tool.png | [Google AI Studio](https://aistudio.google.com/) |
 | scene-3-tool.png | [Claude Code](https://claude.com/product/claude-code) · [Hyperframes](https://github.com/heygen-com/hyperframes) |
 | hyperframe-catalog.png | [Hyperframes Catalog](https://hyperframes.heygen.com/catalog) · [Hyperframes](https://github.com/heygen-com/hyperframes) |
-| casestudy-after.mp4 | [วิดีโอ Reference](https://www.youtube.com/watch?v=R9o0YiA4Bsg) |
 | qr-zip.png | [Node.js](https://nodejs.org/en/download) · [FFmpeg](https://ffmpeg.org/download.html) · [Claude Code](https://claude.com/product/claude-code) |
 
 ## Downloaded clips
