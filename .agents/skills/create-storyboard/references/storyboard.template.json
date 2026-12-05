@@ -1,0 +1,89 @@
+{
+  "title": "ชื่อคลิป",
+  "theme": {
+    "name": "Clean Tech",
+    "mood": "สดใส กระชับ เป็นกันเอง",
+    "aspect": "9:16",
+    "font": "Noto Sans Thai",
+    "colors": ["#111111", "#ffffff", "#ffcc33"],
+    "music": "assets/sfx/09-music/REPLACE.mp3"
+  },
+  "captions": {
+    "facebook": {"body": "ประโยคเปิด\n\nรายละเอียด + CTA\n\n#แฮชแท็ก"},
+    "instagram": {"body": "ประโยคเปิด\n\nCTA\n\n#แฮชแท็ก #Reels"},
+    "youtube": {"title": "ชื่อคลิป", "body": "คำอธิบาย + CTA"},
+    "tiktok": {"body": "สั้น ๆ + #แฮชแท็ก"}
+  },
+  "hooks": [
+    {
+      "formula": "073",
+      "line": "ประโยคแรกที่คนดูได้ยินหรือเห็น",
+      "why": "ทำไมคนดูถึงหยุดดู",
+      "thumbnail": {
+        "headline": "คำบนปก",
+        "visual": "อธิบายภาพปกและการวางตัวอักษร",
+        "source": "assets/footage/REPLACE.mp4",
+        "at": "00:12.0"
+      },
+      "shots": [
+        {
+          "id": "A1",
+          "source": "assets/footage/REPLACE.mp4",
+          "in": "00:12.0",
+          "out": "00:16.0",
+          "headline": "ตัวหนังสือใหญ่บนจอ (ไม่ใส่ก็ได้)",
+          "visual": "เห็นอะไร เฟรมแบบไหน zoom/crop อย่างไร",
+          "sound": {"voice": "original", "sfx": ["assets/sfx/02-impact/REPLACE.mp3"], "note": "เพลงเบาลง"},
+          "subtitle": "auto",
+          "transition": {"type": "jump-cut"}
+        }
+      ]
+    },
+    {
+      "formula": "051",
+      "line": "...",
+      "why": "...",
+      "thumbnail": {"headline": "...", "visual": "...", "source": "assets/footage/REPLACE.mp4", "at": "00:20.0"},
+      "shots": [
+        {
+          "id": "B1",
+          "source": "assets/footage/REPLACE.mp4",
+          "in": "00:20.0",
+          "out": "00:24.0",
+          "visual": "...",
+          "sound": {"voice": "original"},
+          "subtitle": "auto",
+          "transition": {"type": "cut"}
+        }
+      ]
+    },
+    {
+      "formula": "031",
+      "line": "...",
+      "why": "...",
+      "thumbnail": {"headline": "...", "visual": "...", "source": "assets/footage/REPLACE.mp4", "at": "00:30.0"},
+      "shots": [
+        {
+          "id": "C1",
+          "duration": 3,
+          "visual": "กราฟิกล้วน ไม่มี footage",
+          "sound": {"voice": "voiceover", "script": "บทพากย์"},
+          "subtitle": ["บทพากย์"],
+          "transition": {"type": "zoom", "sfx": "assets/sfx/01-transition/REPLACE.mp3"}
+        }
+      ]
+    }
+  ],
+  "body": [
+    {
+      "id": "S1",
+      "source": "assets/footage/REPLACE.mp4",
+      "in": "00:40.0",
+      "out": "00:48.0",
+      "visual": "...",
+      "sound": {"voice": "original"},
+      "subtitle": "auto",
+      "transition": {"type": "fade", "note": "เข้า CTA"}
+    }
+  ]
+}

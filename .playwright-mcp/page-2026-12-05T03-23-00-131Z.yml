@@ -1,0 +1,83 @@
+- generic [ref=f6e5]:
+  - banner:
+    - generic [ref=f6e8]:
+      - generic [ref=f6e10]:
+        - generic [aria-hidden]:
+          - button [disabled]
+        - button "Facebook" [ref=f6e12] [cursor=pointer]:
+          - img "Facebook" [ref=f6e13]
+      - generic [ref=f6e18]:
+        - textbox "Email or phone" [ref=f6e21]
+        - textbox "Password" [ref=f6e24]
+        - button "Log in" [ref=f6e27] [cursor=pointer]
+        - link "Forgotten account?" [ref=f6e34] [cursor=pointer]:
+          - /url: https://www.facebook.com/recover/initiate?ars=royal_blue_bar
+  - generic [ref=f6e40]:
+    - main [ref=f6e46]:
+      - generic [ref=f6e49]:
+        - button [disabled]
+        - generic [ref=f6e50]:
+          - generic [ref=f6e53]:
+            - group [ref=f6e62]
+            - generic [ref=f6e68]:
+              - generic [ref=f6e72]:
+                - text: เคยคิดไหมครับว่าการโคลนตัวเองเป็นเรื่องของเด็กรุ่นใหม่ที่เก่งคอมพิวเตอร์ 🤔 ผู้ชายในคลิปนี้คือโคลน AI เดินได้ หันตัวได้ จัดแว่นไปพูดไปได้ แล้วคุณก็ทำได…
+                - button [ref=f6e74] [cursor=pointer]: See more
+              - generic [ref=f6e76]:
+                - generic [aria-hidden]:
+                  - button [disabled]
+                - generic [aria-hidden]:
+                  - button [disabled]
+            - generic [ref=f6e83]:
+              - generic [ref=f6e86]:
+                - link [ref=f6e89] [cursor=pointer]:
+                  - /url: /profile.php?id=100063776656526&sk=reels_tab&__cft__[0]=AZjXUUqV3XW9M-BdfGovAZa3M_6V5wwZIUvSAw5dKHf8Rs9C_LK8enuppr3tt2Pz-VMU1IOGIN5yIGGnCtHXsuYE63FcfDOzYKc7KN70i0QpehwzV99FV9wz5Wg57oo5AS8uwD-grQcuSAyXkecCPQ
+                - generic [ref=f6e96]:
+                  - heading [level=2] [ref=f6e99]:
+                    - link [ref=f6e103] [cursor=pointer]:
+                      - /url: /profile.php?id=100063776656526&sk=reels_tab&__cft__[0]=AZjXUUqV3XW9M-BdfGovAZa3M_6V5wwZIUvSAw5dKHf8Rs9C_LK8enuppr3tt2Pz-VMU1IOGIN5yIGGnCtHXsuYE63FcfDOzYKc7KN70i0QpehwzV99FV9wz5Wg57oo5AS8uwD-grQcuSAyXkecCPQ&__tn__=-]
+                      - text: Fox-Funnels - Video Marketing Agency
+                  - generic [ref=f6e109]:
+                    - button [ref=f6e112]
+                    - text: Public
+              - generic [ref=f6e114]:
+                - button [ref=f6e119] [cursor=pointer]
+                - button [ref=f6e128] [cursor=pointer]
+                - button [ref=f6e135] [cursor=pointer]
+          - generic [ref=f6e142]:
+            - generic [ref=f6e145]:
+              - button [ref=f6e147] [cursor=pointer]
+              - button [ref=f6e150] [cursor=pointer]
+              - generic [ref=f6e153]: "4"
+            - button [ref=f6e162] [cursor=pointer]
+            - generic [ref=f6e168]:
+              - button [ref=f6e171] [cursor=pointer]
+              - generic [ref=f6e173]: "4"
+        - button [ref=f6e176] [cursor=pointer]
+    - generic [ref=f6e183]:
+      - link [ref=f6e187] [cursor=pointer]:
+        - /url: /
+      - link [ref=f6e192] [cursor=pointer]:
+        - /url: /reel/
+        - text: Reels
+  - dialog [ref=f6e201]:
+    - button "Close" [ref=f6e203] [cursor=pointer]
+    - generic [ref=f6e209]:
+      - generic [ref=f6e210]:
+        - generic [ref=f6e211]: See more on Facebook
+        - generic [ref=f6e218]:
+          - generic: Email address or phone number
+          - textbox "Email address or phone number" [active] [ref=f6e219]
+        - generic [ref=f6e224]:
+          - generic: Password
+          - textbox "Password" [ref=f6e225]
+        - button "Log in to Facebook" [ref=f6e227] [cursor=pointer]:
+          - generic [ref=f6e228]: Log in
+        - link "Forgotten password?" [ref=f6e232] [cursor=pointer]:
+          - /url: https://www.facebook.com/recover/initiate?ars=royal_blue_bar
+        - generic [ref=f6e234]: or
+        - button "Create new account" [ref=f6e243] [cursor=pointer]
+      - generic [ref=f6e249]:
+        - img "QR code to log in with your phone" [ref=f6e251]
+        - generic [ref=f6e253]: Scan the QR code with your phone's camera and enter this code.
+        - generic [ref=f6e255]: PFM-CMG-NQTP

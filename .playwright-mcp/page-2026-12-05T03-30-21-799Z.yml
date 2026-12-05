@@ -1,0 +1,456 @@
+- generic [ref=f3e11]:
+  - generic [ref=f3e13]:
+    - link [ref=f3e16] [cursor=pointer]:
+      - /url: /
+      - img "Instagram" [ref=f3e19]
+    - generic [ref=f3e30]:
+      - link "Log In" [ref=f3e32] [cursor=pointer]:
+        - /url: /accounts/login/?next=%2Fp%2FDd9Ey9Ql0gO%2F&source=desktop_nav
+      - link "Sign Up" [ref=f3e34] [cursor=pointer]:
+        - /url: /accounts/emailsignup/
+  - main [ref=f3e35]:
+    - dialog "Never miss a post from datayolk.official" [ref=f3e40]:
+      - generic [ref=f3e41]:
+        - button [ref=f3e43] [cursor=pointer]:
+          - img "Close" [ref=f3e45]
+        - generic [ref=f3e49]:
+          - generic [ref=f3e50]:
+            - link [ref=f3e52] [cursor=pointer]:
+              - img "datayolk.official's profile picture" [ref=f3e53]
+            - generic [ref=f3e55]:
+              - generic [ref=f3e56]: Never miss a post from datayolk.official
+              - generic [ref=f3e57]: Sign up for Instagram to stay in the loop.
+              - generic [ref=f3e60]:
+                - text: By continuing, you agree to Instagram's
+                - link "Terms of Use" [ref=f3e61] [cursor=pointer]:
+                  - /url: https://help.instagram.com/581066165581870/?locale=en_US
+                - text: and
+                - link "Privacy Policy" [ref=f3e62] [cursor=pointer]:
+                  - /url: https://privacycenter.instagram.com/policy/
+                - text: .
+          - generic [ref=f3e63]:
+            - link "Sign up" [ref=f3e66] [cursor=pointer]:
+              - /url: /accounts/emailsignup/
+            - link "Log in" [ref=f3e69] [cursor=pointer]:
+              - /url: /accounts/login/?source=desktop_dynamic_landing_dialog
+    - generic [ref=f3e70]:
+      - generic [ref=f3e72]:
+        - group "Video player" [ref=f3e90]:
+          - slider "Adjust volume" [ref=f3e91]:
+            - button [ref=f3e93] [cursor=pointer]:
+              - img "Audio is muted" [ref=f3e94]
+        - generic [ref=f3e97]:
+          - generic [ref=f3e99]:
+            - generic [ref=f3e101]:
+              - link [ref=f3e102]:
+                - img "peter.oun's profile picture" [ref=f3e103]
+              - link [ref=f3e106]:
+                - img "datayolk.official's profile picture" [ref=f3e107]
+            - generic [ref=f3e109]:
+              - generic [ref=f3e111]:
+                - link "datayolk.official" [ref=f3e112] [cursor=pointer]:
+                  - /url: /datayolk.official/
+                - text: and
+                - link "peter.oun" [ref=f3e116] [cursor=pointer]:
+                  - /url: /peter.oun/
+              - link "Original audio" [ref=f3e124] [cursor=pointer]:
+                - /url: /reels/audio/29283895774530078/
+            - button [ref=f3e130] [cursor=pointer]:
+              - img "More options" [ref=f3e133]
+          - separator [ref=f3e137]
+          - generic [ref=f3e139]:
+            - generic [ref=f3e141]:
+              - link [ref=f3e143] [cursor=pointer]:
+                - /url: /datayolk.official/
+                - img "datayolk.official's profile picture" [ref=f3e144]
+              - generic [ref=f3e148]:
+                - generic [ref=f3e149]:
+                  - link "datayolk.official Verified" [ref=f3e150] [cursor=pointer]:
+                    - /url: /datayolk.official/
+                    - generic [ref=f3e152]:
+                      - generic [ref=f3e153]: datayolk.official
+                      - img "Verified" [ref=f3e155]
+                  - time [ref=f3e158]: 9w
+                - generic [ref=f3e159]:
+                  - text: เลิกเดาว่าโพสต์ IG ไหนเวิร์ค ไม่เวิร์ค ให้ Claude วิเคราะห์ IG Account และสรุปออกมาเป็น Insight ให้ฟรีคอมเมนต์คำว่า "instagram-insight" เพื่อรับวิธีทำฉบับเต็มวิเคราะห์ Instagram Insight ด้วย Claude AI ฟรี ดูได้เลยว่าโพสต์ไหนได้ View เยอะ โพสต์ไหนคน Save เยอะ แคปชันควรยาวแค่ไหน และโพสต์เวลาไหนดีที่สุด ไม่ต้องนั่งไล่ดูทีละโพสต์เอง
+                  - link "#Claude" [ref=f3e160] [cursor=pointer]:
+                    - /url: /explore/tags/claude/
+                  - link "#ClaudeAI" [ref=f3e161] [cursor=pointer]:
+                    - /url: /explore/tags/claudeai/
+                  - link "#InstagramInsight" [ref=f3e162] [cursor=pointer]:
+                    - /url: /explore/tags/instagraminsight/
+                  - link "#Composio" [ref=f3e163] [cursor=pointer]:
+                    - /url: /explore/tags/composio/
+                  - link "#AIAgent" [ref=f3e164] [cursor=pointer]:
+                    - /url: /explore/tags/aiagent/
+                  - link "#คนทำคอนเทนต์" [ref=f3e165] [cursor=pointer]:
+                    - /url: /explore/tags/%E0%B8%84%E0%B8%99%E0%B8%97%E0%B8%B3%E0%B8%84%E0%B8%AD%E0%B8%99%E0%B9%80%E0%B8%97%E0%B8%99%E0%B8%95%E0%B9%8C/
+                  - link "#วิเคราะห์ข้อมูล" [ref=f3e166] [cursor=pointer]:
+                    - /url: /explore/tags/%E0%B8%A7%E0%B8%B4%E0%B9%80%E0%B8%84%E0%B8%A3%E0%B8%B2%E0%B8%B0%E0%B8%AB%E0%B9%8C%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5/
+            - button [ref=f3e168] [cursor=pointer]:
+              - img "Load more comments" [ref=f3e170]
+            - generic [ref=f3e172]:
+              - generic [ref=f3e175]:
+                - link [ref=f3e177] [cursor=pointer]:
+                  - /url: /mingzkun/
+                  - img "mingzkun's profile picture" [ref=f3e178]
+                - generic [ref=f3e180]:
+                  - generic [ref=f3e182]:
+                    - generic [ref=f3e183]:
+                      - link "mingzkun" [ref=f3e185] [cursor=pointer]:
+                        - /url: /mingzkun/
+                      - link [ref=f3e190] [cursor=pointer]:
+                        - /url: /p/Dd9Ey9Ql0gO/c/18116600197815850/
+                        - time [ref=f3e191]: 6w
+                    - generic [ref=f3e192]: Instagram-insight
+                  - generic [ref=f3e194]:
+                    - button "Like" [ref=f3e195] [cursor=pointer]
+                    - button "Reply" [ref=f3e197] [cursor=pointer]
+              - generic [ref=f3e202]:
+                - link [ref=f3e204] [cursor=pointer]:
+                  - /url: /setthawin/
+                  - img "setthawin's profile picture" [ref=f3e205]
+                - generic [ref=f3e207]:
+                  - generic [ref=f3e209]:
+                    - generic [ref=f3e210]:
+                      - link "setthawin" [ref=f3e212] [cursor=pointer]:
+                        - /url: /setthawin/
+                      - link [ref=f3e217] [cursor=pointer]:
+                        - /url: /p/Dd9Ey9Ql0gO/c/18170984821458322/
+                        - time [ref=f3e218]: 8w
+                    - generic [ref=f3e219]: Instagram-insight
+                  - generic [ref=f3e221]:
+                    - button "1 like" [ref=f3e222] [cursor=pointer]
+                    - button "Reply" [ref=f3e225] [cursor=pointer]
+              - generic [ref=f3e230]:
+                - link [ref=f3e232] [cursor=pointer]:
+                  - /url: /kamon.new/
+                  - img "kamon.new's profile picture" [ref=f3e233]
+                - generic [ref=f3e235]:
+                  - generic [ref=f3e237]:
+                    - generic [ref=f3e238]:
+                      - link "kamon.new" [ref=f3e240] [cursor=pointer]:
+                        - /url: /kamon.new/
+                      - link [ref=f3e245] [cursor=pointer]:
+                        - /url: /p/Dd9Ey9Ql0gO/c/18121884142936706/
+                        - time [ref=f3e246]: 9w
+                    - generic [ref=f3e247]: instagram-insight 🙋🏻‍♀️
+                  - generic [ref=f3e249]:
+                    - button "2 likes" [ref=f3e250] [cursor=pointer]
+                    - button "Reply" [ref=f3e253] [cursor=pointer]
+              - generic [ref=f3e258]:
+                - link [ref=f3e260] [cursor=pointer]:
+                  - /url: /mooknorules/
+                  - img "mooknorules's profile picture" [ref=f3e261]
+                - generic [ref=f3e263]:
+                  - generic [ref=f3e265]:
+                    - generic [ref=f3e266]:
+                      - link "mooknorules" [ref=f3e268] [cursor=pointer]:
+                        - /url: /mooknorules/
+                      - link [ref=f3e273] [cursor=pointer]:
+                        - /url: /p/Dd9Ey9Ql0gO/c/17951099544296031/
+                        - time [ref=f3e274]: 9w
+                    - generic [ref=f3e275]: เท่คับ
+                  - generic [ref=f3e277]:
+                    - button "Like" [ref=f3e278] [cursor=pointer]
+                    - button "Reply" [ref=f3e280] [cursor=pointer]
+              - generic [ref=f3e285]:
+                - link [ref=f3e287] [cursor=pointer]:
+                  - /url: /thanatos66/
+                  - img "thanatos66's profile picture" [ref=f3e288]
+                - generic [ref=f3e290]:
+                  - generic [ref=f3e292]:
+                    - generic [ref=f3e293]:
+                      - link "thanatos66" [ref=f3e295] [cursor=pointer]:
+                        - /url: /thanatos66/
+                      - link [ref=f3e300] [cursor=pointer]:
+                        - /url: /p/Dd9Ey9Ql0gO/c/18123099391923816/
+                        - time [ref=f3e301]: 9w
+                    - generic [ref=f3e302]: Ig insight
+                  - generic [ref=f3e304]:
+                    - button "2 likes" [ref=f3e305] [cursor=pointer]
+                    - button "Reply" [ref=f3e308] [cursor=pointer]
+              - generic [ref=f3e313]:
+                - link [ref=f3e315] [cursor=pointer]:
+                  - /url: /iczz/
+                  - img "iczz's profile picture" [ref=f3e316]
+                - generic [ref=f3e318]:
+                  - generic [ref=f3e320]:
+                    - generic [ref=f3e321]:
+                      - link "iczz Verified" [ref=f3e323] [cursor=pointer]:
+                        - /url: /iczz/
+                        - generic [ref=f3e325]:
+                          - generic [ref=f3e326]: iczz
+                          - img "Verified" [ref=f3e328]
+                      - link [ref=f3e331] [cursor=pointer]:
+                        - /url: /p/Dd9Ey9Ql0gO/c/18106662977524909/
+                        - time [ref=f3e332]: 9w
+                    - generic [ref=f3e333]: instagram-insight
+                  - generic [ref=f3e335]:
+                    - button "2 likes" [ref=f3e336] [cursor=pointer]
+                    - button "Reply" [ref=f3e339] [cursor=pointer]
+              - generic [ref=f3e344]:
+                - link [ref=f3e346] [cursor=pointer]:
+                  - /url: /jazz.ordinaryday/
+                  - img "jazz.ordinaryday's profile picture" [ref=f3e347]
+                - generic [ref=f3e349]:
+                  - generic [ref=f3e351]:
+                    - generic [ref=f3e352]:
+                      - link "jazz.ordinaryday" [ref=f3e354] [cursor=pointer]:
+                        - /url: /jazz.ordinaryday/
+                      - link [ref=f3e359] [cursor=pointer]:
+                        - /url: /p/Dd9Ey9Ql0gO/c/18369905857208007/
+                        - time [ref=f3e360]: 9w
+                    - generic [ref=f3e361]: Instagram-insight
+                  - generic [ref=f3e363]:
+                    - button "1 like" [ref=f3e364] [cursor=pointer]
+                    - button "Reply" [ref=f3e367] [cursor=pointer]
+              - generic [ref=f3e372]:
+                - link [ref=f3e374] [cursor=pointer]:
+                  - /url: /pphxt.tp/
+                  - img "pphxt.tp's profile picture" [ref=f3e375]
+                - generic [ref=f3e377]:
+                  - generic [ref=f3e379]:
+                    - generic [ref=f3e380]:
+                      - link "pphxt.tp" [ref=f3e382] [cursor=pointer]:
+                        - /url: /pphxt.tp/
+                      - link [ref=f3e387] [cursor=pointer]:
+                        - /url: /p/Dd9Ey9Ql0gO/c/17912093196545368/
+                        - time [ref=f3e388]: 9w
+                    - generic [ref=f3e389]: Instagram-insingt
+                  - generic [ref=f3e391]:
+                    - button "1 like" [ref=f3e392] [cursor=pointer]
+                    - button "Reply" [ref=f3e395] [cursor=pointer]
+              - generic [ref=f3e400]:
+                - link [ref=f3e402] [cursor=pointer]:
+                  - /url: /notjiam_projects/
+                  - img "notjiam_projects's profile picture" [ref=f3e403]
+                - generic [ref=f3e405]:
+                  - generic [ref=f3e407]:
+                    - generic [ref=f3e408]:
+                      - link "notjiam_projects" [ref=f3e410] [cursor=pointer]:
+                        - /url: /notjiam_projects/
+                      - link [ref=f3e415] [cursor=pointer]:
+                        - /url: /p/Dd9Ey9Ql0gO/c/18072250781485840/
+                        - time [ref=f3e416]: 9w
+                    - generic [ref=f3e417]: Instagram-insight สนใจครับบ
+                  - generic [ref=f3e419]:
+                    - button "2 likes" [ref=f3e420] [cursor=pointer]
+                    - button "Reply" [ref=f3e423] [cursor=pointer]
+              - generic [ref=f3e428]:
+                - link [ref=f3e430] [cursor=pointer]:
+                  - /url: /nu_pym/
+                  - img "nu_pym's profile picture" [ref=f3e431]
+                - generic [ref=f3e433]:
+                  - generic [ref=f3e435]:
+                    - generic [ref=f3e436]:
+                      - link "nu_pym" [ref=f3e438] [cursor=pointer]:
+                        - /url: /nu_pym/
+                      - link [ref=f3e443] [cursor=pointer]:
+                        - /url: /p/Dd9Ey9Ql0gO/c/18089974676234500/
+                        - time [ref=f3e444]: 9w
+                    - generic [ref=f3e445]: Instagram-insight
+                  - generic [ref=f3e447]:
+                    - button "1 like" [ref=f3e448] [cursor=pointer]
+                    - button "Reply" [ref=f3e451] [cursor=pointer]
+          - generic [ref=f3e454]:
+            - generic [ref=f3e455]:
+              - generic [ref=f3e456]:
+                - button [ref=f3e459] [cursor=pointer]:
+                  - img "Like" [ref=f3e462]
+                - button "61" [ref=f3e464] [cursor=pointer]
+                - button [ref=f3e466] [cursor=pointer]:
+                  - img "Comment" [ref=f3e468]
+                - button "19" [ref=f3e470] [cursor=pointer]
+                - button [ref=f3e471] [cursor=pointer]:
+                  - img "Share" [ref=f3e472]
+              - button [ref=f3e476] [cursor=pointer]:
+                - img "Save" [ref=f3e478]
+            - link [ref=f3e482] [cursor=pointer]:
+              - /url: /datayolk.official/reel/Dd9Ey9Ql0gO/
+              - time [ref=f3e484]: October 1
+          - generic [ref=f3e489]:
+            - link "Log in" [ref=f3e490] [cursor=pointer]:
+              - /url: /accounts/login/?next=%2Fp%2FDd9Ey9Ql0gO%2F&source=post_comment_input
+            - text: to like or comment.
+      - separator [ref=f3e492]
+      - generic [ref=f3e493]:
+        - generic [ref=f3e495]:
+          - text: More posts from
+          - link "datayolk.official" [ref=f3e496] [cursor=pointer]:
+            - /url: /datayolk.official/
+        - generic [ref=f3e499]:
+          - generic [ref=f3e500]:
+            - link [ref=f3e502] [cursor=pointer]:
+              - /url: /datayolk.official/reel/Df4dalSkqET/
+              - img "Video by Datayolk on November 18, 2026. May be an image of text." [ref=f3e505]
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - img "Clip"
+            - link [ref=f3e508] [cursor=pointer]:
+              - /url: /datayolk.official/reel/DemE8gbDMPG/
+              - img "Video by Datayolk on October 17, 2026. May be a meme of text." [ref=f3e511]
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - img "Clip"
+            - link [ref=f3e514] [cursor=pointer]:
+              - /url: /datayolk.official/reel/Da7a5wSjCpg/
+              - img "Video by Datayolk on July 18, 2026." [ref=f3e517]
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - img "Clip"
+          - generic [ref=f3e519]:
+            - link [ref=f3e521] [cursor=pointer]:
+              - /url: /datayolk.official/reel/DgHM6FeFECb/
+              - img "Video by Datayolk on November 23, 2026. May be a meme of one or more people and text." [ref=f3e524]
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - img "Clip"
+            - link [ref=f3e527] [cursor=pointer]:
+              - /url: /datayolk.official/reel/DgANTRyil-0/
+              - img "Video by Datayolk on November 21, 2026. May be an image of sharpener, pie, timer and text." [ref=f3e530]
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - img "Clip"
+            - link [ref=f3e533] [cursor=pointer]:
+              - /url: /datayolk.official/reel/DfuKA3cE4d5/
+              - img "Video by Datayolk on November 14, 2026. May be a meme of text." [ref=f3e536]
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - img "Clip"
+          - generic [ref=f3e538]:
+            - link [ref=f3e540] [cursor=pointer]:
+              - /url: /datayolk.official/reel/DfKG9YlDRhF/
+              - img "Video by Datayolk on October 31, 2026. May be a meme of text." [ref=f3e543]
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - img "Clip"
+            - link [ref=f3e546] [cursor=pointer]:
+              - /url: /datayolk.official/reel/DcivX8zCnOw/
+              - img "Video by Datayolk on August 27, 2026." [ref=f3e549]
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - img "Clip"
+            - link [ref=f3e552] [cursor=pointer]:
+              - /url: /datayolk.official/reel/Db7XzYyAKz7/
+              - img "Video by Datayolk on August 11, 2026." [ref=f3e555]
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - img "Clip"
+        - generic [ref=f3e557]:
+          - link "See more posts" [ref=f3e559] [cursor=pointer]:
+            - /url: /datayolk.official/
+          - separator [ref=f3e561]
+  - contentinfo [ref=f3e562]:
+    - generic [ref=f3e563]:
+      - generic [ref=f3e565]:
+        - link "Meta" [ref=f3e567] [cursor=pointer]:
+          - /url: https://about.meta.com/
+        - link "About" [ref=f3e570] [cursor=pointer]:
+          - /url: https://about.instagram.com/
+        - link "Blog" [ref=f3e573] [cursor=pointer]:
+          - /url: https://about.instagram.com/blog/
+        - link "Jobs" [ref=f3e576] [cursor=pointer]:
+          - /url: https://about.instagram.com/about-us/careers
+        - link "Help" [ref=f3e579] [cursor=pointer]:
+          - /url: https://help.instagram.com/
+        - link "API" [ref=f3e582] [cursor=pointer]:
+          - /url: https://developers.facebook.com/docs/instagram
+        - link "Privacy" [ref=f3e585] [cursor=pointer]:
+          - /url: /legal/privacy/
+        - link "Terms" [ref=f3e588] [cursor=pointer]:
+          - /url: /legal/terms/
+        - link "Locations" [ref=f3e591] [cursor=pointer]:
+          - /url: /explore/locations/
+        - link "Popular" [ref=f3e594] [cursor=pointer]:
+          - /url: /popular/
+        - link "Instagram Lite" [ref=f3e597] [cursor=pointer]:
+          - /url: /web/lite/
+        - link "Meta AI" [ref=f3e600] [cursor=pointer]:
+          - /url: https://www.meta.ai/?utm_source=foa_web_footer
+        - link "Muse" [ref=f3e603] [cursor=pointer]:
+          - /url: https://muse.ai/
+        - link "Threads" [ref=f3e606] [cursor=pointer]:
+          - /url: https://www.threads.com/
+        - link "Contact Uploading & Non-Users" [ref=f3e609] [cursor=pointer]:
+          - /url: https://www.facebook.com/help/instagram/261704639352628
+        - link "Meta Verified" [ref=f3e612] [cursor=pointer]:
+          - /url: /accounts/meta_verified/?entrypoint=web_footer
+      - generic [ref=f3e614]:
+        - generic [ref=f3e615] [cursor=pointer]:
+          - generic [ref=f3e616]:
+            - generic [ref=f3e617]: English
+            - img "Down chevron icon" [ref=f3e620]
+          - combobox "Switch Display Language" [ref=f3e622]:
+            - option "Afrikaans"
+            - option "العربية"
+            - option "Čeština"
+            - option "Dansk"
+            - option "Deutsch"
+            - option "Ελληνικά"
+            - option "English" [selected]
+            - option "English (UK)"
+            - option "Español (España)"
+            - option "Español"
+            - option "فارسی"
+            - option "Suomi"
+            - option "Français"
+            - option "עברית"
+            - option "Bahasa Indonesia"
+            - option "Italiano"
+            - option "日本語"
+            - option "한국어"
+            - option "Bahasa Melayu"
+            - option "Norsk"
+            - option "Nederlands"
+            - option "Polski"
+            - option "Português (Brasil)"
+            - option "Português (Portugal)"
+            - option "Русский"
+            - option "Svenska"
+            - option "ภาษาไทย"
+            - option "Filipino"
+            - option "Türkçe"
+            - option "中文(简体)"
+            - option "中文(台灣)"
+            - option "বাংলা"
+            - option "ગુજરાતી"
+            - option "हिन्दी"
+            - option "Hrvatski"
+            - option "Magyar"
+            - option "ಕನ್ನಡ"
+            - option "മലയാളം"
+            - option "मराठी"
+            - option "नेपाली"
+            - option "ਪੰਜਾਬੀ"
+            - option "සිංහල"
+            - option "Slovenčina"
+            - option "தமிழ்"
+            - option "తెలుగు"
+            - option "اردو"
+            - option "Tiếng Việt"
+            - option "中文(香港)"
+            - option "Български"
+            - option "Français (Canada)"
+            - option "Română"
+            - option "Српски"
+            - option "Українська"
+        - generic [ref=f3e623]: © 2026 Instagram from Meta

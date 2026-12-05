@@ -1,0 +1,558 @@
+- generic [ref=e2]:
+  - blockquote [aria-hidden] [ref=e3]:
+    - heading [level=2] [ref=e4]: Documentation Index
+    - paragraph [ref=e5]:
+      - text: "Fetch the complete documentation index at:"
+      - link [ref=e6] [cursor=pointer]:
+        - /url: /llms.txt
+        - text: /llms.txt
+    - paragraph [ref=e7]: Use this file to discover all available pages before exploring further.
+  - generic [ref=e8]:
+    - link "Skip to main content" [ref=e9] [cursor=pointer]:
+      - /url: "#content-area"
+    - generic [ref=e11]:
+      - banner [ref=e12]:
+        - generic [ref=e15]:
+          - generic [ref=e18]:
+            - link "HyperFrames home page light logo" [ref=e20] [cursor=pointer]:
+              - /url: https://hyperframes.heygen.com/
+              - generic [ref=e21]: HyperFrames home page
+              - img "light logo" [ref=e22]
+            - button "Search..." [ref=e24] [cursor=pointer]:
+              - generic [ref=e29]: ⌘K
+            - generic [ref=e30]:
+              - navigation "Main" [ref=e32]:
+                - list [ref=e33]:
+                  - listitem [ref=e34]:
+                    - link "Desktop app" [ref=e35] [cursor=pointer]:
+                      - /url: https://hyperframes.studio/studio
+                  - listitem [ref=e37]:
+                    - link "★" [ref=e38] [cursor=pointer]:
+                      - /url: https://github.com/heygen-com/hyperframes
+                  - listitem [ref=e41]:
+                    - link "115 online" [ref=e42] [cursor=pointer]:
+                      - /url: https://discord.gg/7uMDe3PwQn
+                  - listitem [ref=e49]:
+                    - link "Open Studio" [ref=e50] [cursor=pointer]:
+                      - /url: https://hyperframes.studio/agent?src=docs-navbar
+              - button "Change theme preference" [ref=e56] [cursor=pointer]
+          - generic [ref=e61]:
+            - button "Docs" [ref=e62] [cursor=pointer]
+            - link "Catalog" [ref=e67] [cursor=pointer]:
+              - /url: /catalog
+      - generic [ref=e69]:
+        - navigation "Pages" [ref=e70]:
+          - list [ref=e74]:
+            - listitem [ref=e75]:
+              - link "Featured" [ref=e76] [cursor=pointer]:
+                - /url: /catalog
+            - listitem [ref=e80]:
+              - button "3D 11" [ref=e81] [cursor=pointer]:
+                - generic [ref=e82]:
+                  - generic [ref=e83]: 3D
+                  - generic [ref=e84]: "11"
+              - text: "Three.js scenes and objects: camera moves, product turntables, glass, exploded layers."
+            - listitem [ref=e89]:
+              - button "Carousels 25" [ref=e90] [cursor=pointer]:
+                - generic [ref=e91]:
+                  - generic [ref=e92]: Carousels
+                  - generic [ref=e93]: "25"
+              - text: Image cards that circle, orbit, or sweep a path across the frame.
+            - listitem [ref=e98]:
+              - button "Text & captions 74" [ref=e99] [cursor=pointer]:
+                - generic [ref=e100]:
+                  - generic [ref=e101]: Text & captions
+                  - generic [ref=e102]: "74"
+              - text: Word-by-word caption reveals, highlights, and kinetic type.
+            - listitem [ref=e107]:
+              - button "Code 12" [ref=e108] [cursor=pointer]:
+                - generic [ref=e109]:
+                  - generic [ref=e110]: Code
+                  - generic [ref=e111]: "12"
+              - text: Code snippets that type, diff, highlight, and morph on screen.
+            - listitem [ref=e116]:
+              - button "Transitions 31" [ref=e117] [cursor=pointer]:
+                - generic [ref=e118]:
+                  - generic [ref=e119]: Transitions
+                  - generic [ref=e120]: "31"
+              - text: "Cuts between shots: zooms, warps, glitches, light leaks."
+            - listitem [ref=e125]:
+              - button "Data & charts 18" [ref=e126] [cursor=pointer]:
+                - generic [ref=e127]:
+                  - generic [ref=e128]: Data & charts
+                  - generic [ref=e129]: "18"
+              - text: Bar, line, and progress charts that animate their own data in.
+            - listitem [ref=e134]:
+              - button "Scenes & demos 93" [ref=e135] [cursor=pointer]:
+                - generic [ref=e136]:
+                  - generic [ref=e137]: Scenes & demos
+                  - generic [ref=e138]: "93"
+              - text: "Full scenes: app showcases, chat exchanges, product demos."
+            - listitem [ref=e143]:
+              - button "Cursors 14" [ref=e144] [cursor=pointer]:
+                - generic [ref=e145]:
+                  - generic [ref=e146]: Cursors
+                  - generic [ref=e147]: "14"
+              - text: Pointers that glide, click, drag, select, and steer the eye across a UI.
+            - listitem [ref=e152]:
+              - button "Motion & effects 97" [ref=e153] [cursor=pointer]:
+                - generic [ref=e154]:
+                  - generic [ref=e155]: Motion & effects
+                  - generic [ref=e156]: "97"
+              - text: "General-purpose motion: hovers, pops, blurs, grids, paths."
+            - listitem [ref=e161]:
+              - button "Surfaces 26" [ref=e162] [cursor=pointer]:
+                - generic [ref=e163]:
+                  - generic [ref=e164]: Surfaces
+                  - generic [ref=e165]: "26"
+              - text: "Background textures and screen treatments: grain, halftone, glass."
+            - listitem [ref=e170]:
+              - button "Blocks 47" [ref=e171] [cursor=pointer]:
+                - generic [ref=e172]:
+                  - generic [ref=e173]: Blocks
+                  - generic [ref=e174]: "47"
+              - text: Flowcharts, sketched frames, speech bubbles, and outro cards.
+        - generic [ref=e179]:
+          - generic [ref=e180]:
+            - generic [ref=e181]:
+              - region "Explore the catalog" [ref=e182]:
+                - heading [level=1] [ref=e183]:
+                  - generic "Motion" [ref=e184]:
+                    - generic [aria-hidden] [ref=e185]: M
+                    - generic [aria-hidden] [ref=e186]: o
+                    - generic [aria-hidden] [ref=e187]: t
+                    - generic [aria-hidden] [ref=e188]: ı
+                    - generic [aria-hidden] [ref=e189]: o
+                    - generic [aria-hidden] [ref=e190]: "n"
+                  - text: ready to install.
+                - paragraph [ref=e191]: Find the scene, caption, or finishing touch for your next video. Preview the motion, pick a favorite, and make it your own.
+                - searchbox "Search the catalog" [ref=e192]
+                - button "Pause previews" [ref=e193] [cursor=pointer]
+              - region "Browse catalog" [ref=e194]:
+                - generic [ref=e195]:
+                  - region "3D" [ref=e196]:
+                    - generic [ref=e197]:
+                      - heading "3D" [level=2] [ref=e198]
+                      - button "Show all 11 3D" [ref=e199] [cursor=pointer]: Show All 11
+                    - generic [ref=e202]:
+                      - link "Canopy Part Title preview Canopy Part Title published 3d-motion · title-card" [ref=e203] [cursor=pointer]:
+                        - /url: /catalog/blocks/canopy-part-title
+                        - img "Canopy Part Title preview" [ref=e205]
+                        - generic [ref=e206]:
+                          - generic [ref=e207]:
+                            - heading "Canopy Part Title" [level=3] [ref=e208]
+                            - generic [ref=e209]: published
+                          - paragraph [ref=e210]: 3d-motion · title-card
+                      - link "Code Slice Hero preview Code Slice Hero published 3d-motion · transition" [ref=e211] [cursor=pointer]:
+                        - /url: /catalog/blocks/code-slice-hero
+                        - img "Code Slice Hero preview" [ref=e213]
+                        - generic [ref=e214]:
+                          - generic [ref=e215]:
+                            - heading "Code Slice Hero" [level=3] [ref=e216]
+                            - generic [ref=e217]: published
+                          - paragraph [ref=e218]: 3d-motion · transition
+                      - link "Cuboid Carousel preview Cuboid Carousel published 3d-motion · carousel" [ref=e219] [cursor=pointer]:
+                        - /url: /catalog/blocks/cuboid-carousel
+                        - img "Cuboid Carousel preview" [ref=e221]
+                        - generic [ref=e222]:
+                          - generic [ref=e223]:
+                            - heading "Cuboid Carousel" [level=3] [ref=e224]
+                            - generic [ref=e225]: published
+                          - paragraph [ref=e226]: 3d-motion · carousel
+                      - link "Frost Sequence Camera Orbit preview Frost Sequence Camera Orbit published 3d-motion · ice" [ref=e227] [cursor=pointer]:
+                        - /url: /catalog/blocks/frost-sequence-camera-orbit
+                        - img "Frost Sequence Camera Orbit preview" [ref=e229]
+                        - generic [ref=e230]:
+                          - generic [ref=e231]:
+                            - heading "Frost Sequence Camera Orbit" [level=3] [ref=e232]
+                            - generic [ref=e233]: published
+                          - paragraph [ref=e234]: 3d-motion · ice
+                      - link "Glass Shard Title preview Glass Shard Title published 3d-motion · title-card" [ref=e235] [cursor=pointer]:
+                        - /url: /catalog/blocks/glass-shard-title
+                        - img "Glass Shard Title preview" [ref=e237]
+                        - generic [ref=e238]:
+                          - generic [ref=e239]:
+                            - heading "Glass Shard Title" [level=3] [ref=e240]
+                            - generic [ref=e241]: published
+                          - paragraph [ref=e242]: 3d-motion · title-card
+                      - link "Orbit Card preview Orbit Card published 3d-motion · cards" [ref=e243] [cursor=pointer]:
+                        - /url: /catalog/blocks/orbit-card
+                        - img "Orbit Card preview" [ref=e245]
+                        - generic [ref=e246]:
+                          - generic [ref=e247]:
+                            - heading "Orbit Card" [level=3] [ref=e248]
+                            - generic [ref=e249]: published
+                          - paragraph [ref=e250]: 3d-motion · cards
+                  - region "Carousels" [ref=e251]:
+                    - generic [ref=e252]:
+                      - heading "Carousels" [level=2] [ref=e253]
+                      - button "Show all 25 Carousels" [ref=e254] [cursor=pointer]: Show All 25
+                    - generic [ref=e257]:
+                      - link "Circle Carousel 1 preview Circle Carousel 1 published carousel · gallery" [ref=e258] [cursor=pointer]:
+                        - /url: /catalog/blocks/carousel-circle-1
+                        - img "Circle Carousel 1 preview" [ref=e260]
+                        - generic [ref=e261]:
+                          - generic [ref=e262]:
+                            - heading "Circle Carousel 1" [level=3] [ref=e263]
+                            - generic [ref=e264]: published
+                          - paragraph [ref=e265]: carousel · gallery
+                      - link "Circle Carousel 2 preview Circle Carousel 2 published carousel · gallery" [ref=e266] [cursor=pointer]:
+                        - /url: /catalog/blocks/carousel-circle-2
+                        - img "Circle Carousel 2 preview" [ref=e268]
+                        - generic [ref=e269]:
+                          - generic [ref=e270]:
+                            - heading "Circle Carousel 2" [level=3] [ref=e271]
+                            - generic [ref=e272]: published
+                          - paragraph [ref=e273]: carousel · gallery
+                      - link "Circle Carousel 3 preview Circle Carousel 3 published carousel · gallery" [ref=e274] [cursor=pointer]:
+                        - /url: /catalog/blocks/carousel-circle-3
+                        - img "Circle Carousel 3 preview" [ref=e276]
+                        - generic [ref=e277]:
+                          - generic [ref=e278]:
+                            - heading "Circle Carousel 3" [level=3] [ref=e279]
+                            - generic [ref=e280]: published
+                          - paragraph [ref=e281]: carousel · gallery
+                  - region "Text & captions" [ref=e282]:
+                    - generic [ref=e283]:
+                      - heading "Text & captions" [level=2] [ref=e284]
+                      - button "Show all 74 Text & captions" [ref=e285] [cursor=pointer]: Show All 74
+                    - generic [ref=e288]:
+                      - link "Clip Wipe preview Clip Wipe published captions · caption-style" [ref=e289] [cursor=pointer]:
+                        - /url: /catalog/components/caption-clip-wipe
+                        - img "Clip Wipe preview" [ref=e291]
+                        - generic [ref=e292]:
+                          - generic [ref=e293]:
+                            - heading "Clip Wipe" [level=3] [ref=e294]
+                            - generic [ref=e295]: published
+                          - paragraph [ref=e296]: captions · caption-style
+                      - link "Editorial Emphasis preview Editorial Emphasis published captions · caption-style" [ref=e297] [cursor=pointer]:
+                        - /url: /catalog/components/caption-editorial-emphasis
+                        - img "Editorial Emphasis preview" [ref=e299]
+                        - generic [ref=e300]:
+                          - generic [ref=e301]:
+                            - heading "Editorial Emphasis" [level=3] [ref=e302]
+                            - generic [ref=e303]: published
+                          - paragraph [ref=e304]: captions · caption-style
+                      - link "Emoji Pop preview Emoji Pop published captions · caption-style" [ref=e305] [cursor=pointer]:
+                        - /url: /catalog/components/caption-emoji-pop
+                        - img "Emoji Pop preview" [ref=e307]
+                        - generic [ref=e308]:
+                          - generic [ref=e309]:
+                            - heading "Emoji Pop" [level=3] [ref=e310]
+                            - generic [ref=e311]: published
+                          - paragraph [ref=e312]: captions · caption-style
+                  - region "Code" [ref=e313]:
+                    - generic [ref=e314]:
+                      - heading "Code" [level=2] [ref=e315]
+                      - button "Show all 12 Code" [ref=e316] [cursor=pointer]: Show All 12
+                    - generic [ref=e319]:
+                      - link "Code 3D Extrude preview Code 3D Extrude published code · code-animation" [ref=e320] [cursor=pointer]:
+                        - /url: /catalog/blocks/code-3d-extrude
+                        - img "Code 3D Extrude preview" [ref=e322]
+                        - generic [ref=e323]:
+                          - generic [ref=e324]:
+                            - heading "Code 3D Extrude" [level=3] [ref=e325]
+                            - generic [ref=e326]: published
+                          - paragraph [ref=e327]: code · code-animation
+                      - link "Code Diff preview Code Diff published code · code-animation" [ref=e328] [cursor=pointer]:
+                        - /url: /catalog/blocks/code-diff
+                        - img "Code Diff preview" [ref=e330]
+                        - generic [ref=e331]:
+                          - generic [ref=e332]:
+                            - heading "Code Diff" [level=3] [ref=e333]
+                            - generic [ref=e334]: published
+                          - paragraph [ref=e335]: code · code-animation
+                      - link "Code Highlight Sweep preview Code Highlight Sweep published code · code-animation" [ref=e336] [cursor=pointer]:
+                        - /url: /catalog/blocks/code-highlight
+                        - img "Code Highlight Sweep preview" [ref=e338]
+                        - generic [ref=e339]:
+                          - generic [ref=e340]:
+                            - heading "Code Highlight Sweep" [level=3] [ref=e341]
+                            - generic [ref=e342]: published
+                          - paragraph [ref=e343]: code · code-animation
+                  - region "Transitions" [ref=e344]:
+                    - generic [ref=e345]:
+                      - heading "Transitions" [level=2] [ref=e346]
+                      - button "Show all 31 Transitions" [ref=e347] [cursor=pointer]: Show All 31
+                    - generic [ref=e350]:
+                      - link "3D Transitions preview 3D Transitions published transition · showcase" [ref=e351] [cursor=pointer]:
+                        - /url: /catalog/blocks/transitions-3d
+                        - img "3D Transitions preview" [ref=e353]
+                        - generic [ref=e354]:
+                          - generic [ref=e355]:
+                            - heading "3D Transitions" [level=3] [ref=e356]
+                            - generic [ref=e357]: published
+                          - paragraph [ref=e358]: transition · showcase
+                      - link "Blur Transitions preview Blur Transitions published transition · showcase" [ref=e359] [cursor=pointer]:
+                        - /url: /catalog/blocks/transitions-blur
+                        - img "Blur Transitions preview" [ref=e361]
+                        - generic [ref=e362]:
+                          - generic [ref=e363]:
+                            - heading "Blur Transitions" [level=3] [ref=e364]
+                            - generic [ref=e365]: published
+                          - paragraph [ref=e366]: transition · showcase
+                      - link "Chromatic Radial Split preview Chromatic Radial Split published transition · shader" [ref=e367] [cursor=pointer]:
+                        - /url: /catalog/blocks/chromatic-radial-split
+                        - img "Chromatic Radial Split preview" [ref=e369]
+                        - generic [ref=e370]:
+                          - generic [ref=e371]:
+                            - heading "Chromatic Radial Split" [level=3] [ref=e372]
+                            - generic [ref=e373]: published
+                          - paragraph [ref=e374]: transition · shader
+                  - region "Data & charts" [ref=e375]:
+                    - generic [ref=e376]:
+                      - heading "Data & charts" [level=2] [ref=e377]
+                      - button "Show all 18 Data & charts" [ref=e378] [cursor=pointer]: Show All 18
+                    - generic [ref=e381]:
+                      - link "Data Chart preview Data Chart published data · chart" [ref=e382] [cursor=pointer]:
+                        - /url: /catalog/blocks/data-chart
+                        - img "Data Chart preview" [ref=e384]
+                        - generic [ref=e385]:
+                          - generic [ref=e386]:
+                            - heading "Data Chart" [level=3] [ref=e387]
+                            - generic [ref=e388]: published
+                          - paragraph [ref=e389]: data · chart
+                      - link "Spain Map preview Spain Map published data · map" [ref=e390] [cursor=pointer]:
+                        - /url: /catalog/blocks/spain-map
+                        - img "Spain Map preview" [ref=e392]
+                        - generic [ref=e393]:
+                          - generic [ref=e394]:
+                            - heading "Spain Map" [level=3] [ref=e395]
+                            - generic [ref=e396]: published
+                          - paragraph [ref=e397]: data · map
+                      - link "US Bubble Map preview US Bubble Map published data · map" [ref=e398] [cursor=pointer]:
+                        - /url: /catalog/blocks/us-map-bubble
+                        - img "US Bubble Map preview" [ref=e400]
+                        - generic [ref=e401]:
+                          - generic [ref=e402]:
+                            - heading "US Bubble Map" [level=3] [ref=e403]
+                            - generic [ref=e404]: published
+                          - paragraph [ref=e405]: data · map
+                  - region "Scenes & demos" [ref=e406]:
+                    - generic [ref=e407]:
+                      - heading "Scenes & demos" [level=2] [ref=e408]
+                      - button "Show all 93 Scenes & demos" [ref=e409] [cursor=pointer]: Show All 93
+                    - generic [ref=e412]:
+                      - link "3D UI Reveal preview 3D UI Reveal published showcase · 3d" [ref=e413] [cursor=pointer]:
+                        - /url: /catalog/blocks/ui-3d-reveal
+                        - img "3D UI Reveal preview" [ref=e415]
+                        - generic [ref=e416]:
+                          - generic [ref=e417]:
+                            - heading "3D UI Reveal" [level=3] [ref=e418]
+                            - generic [ref=e419]: published
+                          - paragraph [ref=e420]: showcase · 3d
+                      - link "AI Chat Reveal preview AI Chat Reveal published showcase · mock-ui" [ref=e421] [cursor=pointer]:
+                        - /url: /catalog/blocks/ai-chat-reveal
+                        - img "AI Chat Reveal preview" [ref=e423]
+                        - generic [ref=e424]:
+                          - generic [ref=e425]:
+                            - heading "AI Chat Reveal" [level=3] [ref=e426]
+                            - generic [ref=e427]: published
+                          - paragraph [ref=e428]: showcase · mock-ui
+                      - link "App Showcase preview App Showcase published showcase · app" [ref=e429] [cursor=pointer]:
+                        - /url: /catalog/blocks/app-showcase
+                        - img "App Showcase preview" [ref=e431]
+                        - generic [ref=e432]:
+                          - generic [ref=e433]:
+                            - heading "App Showcase" [level=3] [ref=e434]
+                            - generic [ref=e435]: published
+                          - paragraph [ref=e436]: showcase · app
+                  - region "Cursors" [ref=e437]:
+                    - generic [ref=e438]:
+                      - heading "Cursors" [level=2] [ref=e439]
+                      - button "Show all 14 Cursors" [ref=e440] [cursor=pointer]: Show All 14
+                    - generic [ref=e443]:
+                      - link "Agent Cursor preview Agent Cursor published cursor · motion-primitive" [ref=e444] [cursor=pointer]:
+                        - /url: /catalog/components/agent-cursor
+                        - img "Agent Cursor preview" [ref=e446]
+                        - generic [ref=e447]:
+                          - generic [ref=e448]:
+                            - heading "Agent Cursor" [level=3] [ref=e449]
+                            - generic [ref=e450]: published
+                          - paragraph [ref=e451]: cursor · motion-primitive
+                      - link "Annotate Cursor preview Annotate Cursor published cursor · motion-primitive" [ref=e452] [cursor=pointer]:
+                        - /url: /catalog/components/cursor-annotate
+                        - img "Annotate Cursor preview" [ref=e454]
+                        - generic [ref=e455]:
+                          - generic [ref=e456]:
+                            - heading "Annotate Cursor" [level=3] [ref=e457]
+                            - generic [ref=e458]: published
+                          - paragraph [ref=e459]: cursor · motion-primitive
+                      - link "Context Menu Cursor preview Context Menu Cursor published cursor · motion-primitive" [ref=e460] [cursor=pointer]:
+                        - /url: /catalog/components/cursor-context-menu
+                        - img "Context Menu Cursor preview" [ref=e462]
+                        - generic [ref=e463]:
+                          - generic [ref=e464]:
+                            - heading "Context Menu Cursor" [level=3] [ref=e465]
+                            - generic [ref=e466]: published
+                          - paragraph [ref=e467]: cursor · motion-primitive
+                  - region "Motion & effects" [ref=e468]:
+                    - generic [ref=e469]:
+                      - heading "Motion & effects" [level=2] [ref=e470]
+                      - button "Show all 97 Motion & effects" [ref=e471] [cursor=pointer]: Show All 97
+                    - generic [ref=e474]:
+                      - link "Camcorder HUD preview Camcorder HUD published camcorder · camera" [ref=e475] [cursor=pointer]:
+                        - /url: /catalog/blocks/camcorder-hud
+                        - img "Camcorder HUD preview" [ref=e477]
+                        - generic [ref=e478]:
+                          - generic [ref=e479]:
+                            - heading "Camcorder HUD" [level=3] [ref=e480]
+                            - generic [ref=e481]: published
+                          - paragraph [ref=e482]: camcorder · camera
+                      - link "Arc Motion Path preview Arc Motion Path published video-primitive · motionpath" [ref=e483] [cursor=pointer]:
+                        - /url: /catalog/components/arc-motion-path
+                        - img "Arc Motion Path preview" [ref=e485]
+                        - generic [ref=e486]:
+                          - generic [ref=e487]:
+                            - heading "Arc Motion Path" [level=3] [ref=e488]
+                            - generic [ref=e489]: published
+                          - paragraph [ref=e490]: video-primitive · motionpath
+                      - link "Avatar Group Hover preview Avatar Group Hover published video-primitive · transition-primitive" [ref=e491] [cursor=pointer]:
+                        - /url: /catalog/components/avatar-group-hover
+                        - img "Avatar Group Hover preview" [ref=e493]
+                        - generic [ref=e494]:
+                          - generic [ref=e495]:
+                            - heading "Avatar Group Hover" [level=3] [ref=e496]
+                            - generic [ref=e497]: published
+                          - paragraph [ref=e498]: video-primitive · transition-primitive
+                  - region "Surfaces" [ref=e499]:
+                    - generic [ref=e500]:
+                      - heading "Surfaces" [level=2] [ref=e501]
+                      - button "Show all 26 Surfaces" [ref=e502] [cursor=pointer]: Show All 26
+                    - generic [ref=e505]:
+                      - link "Filmed Screen preview Filmed Screen experimental filmed · screen" [ref=e506] [cursor=pointer]:
+                        - /url: /catalog/components/filmed-screen
+                        - img "Filmed Screen preview" [ref=e508]
+                        - generic [ref=e509]:
+                          - generic [ref=e510]:
+                            - heading "Filmed Screen" [level=3] [ref=e511]
+                            - generic [ref=e512]: experimental
+                          - paragraph [ref=e513]: filmed · screen
+                      - link "iOS 26 Liquid Glass Home Screen preview iOS 26 Liquid Glass Home Screen experimental liquid-glass-html-in-canvas · webgpu" [ref=e514] [cursor=pointer]:
+                        - /url: /catalog/blocks/ios26-liquid-glass
+                        - img "iOS 26 Liquid Glass Home Screen preview" [ref=e516]
+                        - generic [ref=e517]:
+                          - generic [ref=e518]:
+                            - heading "iOS 26 Liquid Glass Home Screen" [level=3] [ref=e519]
+                            - generic [ref=e520]: experimental
+                          - paragraph [ref=e521]: liquid-glass-html-in-canvas · webgpu
+                      - link "iPhone & MacBook 3D Showcase preview iPhone & MacBook 3D Showcase experimental html-in-canvas · 3d" [ref=e522] [cursor=pointer]:
+                        - /url: /catalog/blocks/vfx-iphone-device
+                        - img "iPhone & MacBook 3D Showcase preview" [ref=e524]
+                        - generic [ref=e525]:
+                          - generic [ref=e526]:
+                            - heading "iPhone & MacBook 3D Showcase" [level=3] [ref=e527]
+                            - generic [ref=e528]: experimental
+                          - paragraph [ref=e529]: html-in-canvas · 3d
+                  - region "Blocks" [ref=e530]:
+                    - generic [ref=e531]:
+                      - heading "Blocks" [level=2] [ref=e532]
+                      - button "Show all 47 Blocks" [ref=e533] [cursor=pointer]: Show All 47
+                    - generic [ref=e536]:
+                      - link "Flowchart preview Flowchart published diagram · flowchart" [ref=e537] [cursor=pointer]:
+                        - /url: /catalog/blocks/flowchart
+                        - img "Flowchart preview" [ref=e539]
+                        - generic [ref=e540]:
+                          - generic [ref=e541]:
+                            - heading "Flowchart" [level=3] [ref=e542]
+                            - generic [ref=e543]: published
+                          - paragraph [ref=e544]: diagram · flowchart
+                      - link "Flowchart Vertical preview Flowchart Vertical published diagram · flowchart" [ref=e545] [cursor=pointer]:
+                        - /url: /catalog/blocks/flowchart-vertical
+                        - img "Flowchart Vertical preview" [ref=e547]
+                        - generic [ref=e548]:
+                          - generic [ref=e549]:
+                            - heading "Flowchart Vertical" [level=3] [ref=e550]
+                            - generic [ref=e551]: published
+                          - paragraph [ref=e552]: diagram · flowchart
+                      - link "Logo Outro preview Logo Outro published branding · outro" [ref=e553] [cursor=pointer]:
+                        - /url: /catalog/blocks/logo-outro
+                        - img "Logo Outro preview" [ref=e555]
+                        - generic [ref=e556]:
+                          - generic [ref=e557]:
+                            - heading "Logo Outro" [level=3] [ref=e558]
+                            - generic [ref=e559]: published
+                          - paragraph [ref=e560]: branding · outro
+            - heading "Related topics" [level=2] [ref=e561]
+            - generic [ref=e562]:
+              - link [ref=e563] [cursor=pointer]:
+                - link [aria-hidden] [ref=e565]:
+                  - /url: /studio/assets-and-blocks
+                  - generic [ref=e568]:
+                    - heading [level=2] [ref=e569]: Add Catalog items in Studio
+                    - generic [ref=e570]: Drop a catalog block or component into a project from the browser editor.
+              - link [ref=e572] [cursor=pointer]:
+                - link [aria-hidden] [ref=e574]:
+                  - /url: /concepts/compositions
+                  - generic [ref=e577]:
+                    - heading [level=2] [ref=e578]: Put blocks together into one video
+                    - generic [ref=e579]: Combine items, add your own motion, go past a single block.
+              - link [ref=e581] [cursor=pointer]:
+                - link [aria-hidden] [ref=e583]:
+                  - /url: /contributing/catalog
+                  - generic [ref=e586]:
+                    - heading [level=2] [ref=e587]: Contribute a Catalog item
+                    - generic [ref=e588]: Add a new block or component to this catalog.
+              - link [ref=e590] [cursor=pointer]:
+                - link [aria-hidden] [ref=e592]:
+                  - /url: https://hyperframes.studio/tools/ai-motion-graphics
+                  - generic [ref=e598]:
+                    - heading [level=2] [ref=e599]: Make motion graphics in HyperFrames Studio
+                    - generic [ref=e600]: Describe a title, chart or logo reveal and the agent builds it. No code needed.
+          - contentinfo [ref=e602]:
+            - generic [ref=e603]:
+              - generic [ref=e604]:
+                - generic [ref=e605]:
+                  - link "HyperFrames home page light logo" [ref=e606] [cursor=pointer]:
+                    - /url: https://hyperframes.heygen.com/
+                    - generic [ref=e607]: HyperFrames home page
+                    - img "light logo" [ref=e608]
+                  - generic [ref=e609]:
+                    - link "github" [ref=e610] [cursor=pointer]:
+                      - /url: https://github.com/heygen-com/hyperframes
+                    - link "discord" [ref=e613] [cursor=pointer]:
+                      - /url: https://discord.gg/7uMDe3PwQn
+                    - link "x" [ref=e616] [cursor=pointer]:
+                      - /url: https://x.com/HyperFrames_
+                - generic [ref=e619]:
+                  - generic [ref=e621]:
+                    - paragraph [ref=e622]: Explore
+                    - link "Introduction" [ref=e623] [cursor=pointer]:
+                      - /url: /introduction
+                    - link "Make your first video" [ref=e624] [cursor=pointer]:
+                      - /url: /quickstart
+                    - link "Examples" [ref=e625] [cursor=pointer]:
+                      - /url: /examples
+                  - generic [ref=e627]:
+                    - paragraph [ref=e628]: Build
+                    - link "Browser editor" [ref=e629] [cursor=pointer]:
+                      - /url: /studio
+                    - link "Catalog" [ref=e630] [cursor=pointer]:
+                      - /url: /catalog
+                    - link "Developers" [ref=e631] [cursor=pointer]:
+                      - /url: /developers/overview
+                  - generic [ref=e633]:
+                    - paragraph [ref=e634]: Resources
+                    - link "Product updates" [ref=e635] [cursor=pointer]:
+                      - /url: /product-updates
+                    - link "Download the app" [ref=e636] [cursor=pointer]:
+                      - /url: https://hyperframes.studio/studio/download?src=docs-footer
+                    - link "Blog" [ref=e637] [cursor=pointer]:
+                      - /url: https://hyperframes.studio/blog?src=docs-footer
+                    - link "Tools" [ref=e638] [cursor=pointer]:
+                      - /url: https://hyperframes.studio/tools?src=docs-footer
+                    - link "GitHub" [ref=e639] [cursor=pointer]:
+                      - /url: https://github.com/heygen-com/hyperframes
+                  - generic [ref=e641]:
+                    - paragraph [ref=e642]: Made by HeyGen
+                    - link "heygen.com" [ref=e643] [cursor=pointer]:
+                      - /url: https://www.heygen.com
+              - generic [ref=e645]:
+                - link "Powered by This documentation is built and hosted on Mintlify, a developer documentation platform" [ref=e647] [cursor=pointer]:
+                  - /url: https://www.mintlify.com?utm_campaign=poweredBy&utm_medium=referral&utm_source=hyperframes
+                  - generic [ref=e648]: Powered by
+                  - generic [ref=e658]: This documentation is built and hosted on Mintlify, a developer documentation platform
+                - generic [ref=e659]:
+                  - button "Switch to system theme" [pressed] [ref=e660] [cursor=pointer]
+                  - button "Switch to light theme" [ref=e663] [cursor=pointer]
+                  - button "Switch to dark theme" [ref=e666] [cursor=pointer]

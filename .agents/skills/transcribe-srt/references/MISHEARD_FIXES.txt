@@ -1,0 +1,30 @@
+# MISHEARD_FIXES: words the speech model often gets wrong.
+# transcribe.py applies this file on every run. Add a line when a miss repeats.
+#
+# Format, one rule per line:
+#   wrong => right     replace automatically
+#   wrong ?> right     only warn; a person decides (for words that are sometimes correct)
+#
+# Matching is case-sensitive, ignores spaces, and only hits whole words,
+# so a rule for "โมดู" does not touch "โมดูล".
+# Rules run from top to bottom. Put longer variants first.
+# Lines starting with # are ignored.
+
+# ── Thai spelling ─────────────────────────────────────────────
+คอมพิเตอร์ => คอมพิวเตอร์
+สมาทโฟน => สมาร์ทโฟน
+อัตโนมัส => อัตโนมัติ
+บิษัท => บริษัท
+
+# ── Context dependent (warn only) ─────────────────────────────
+โคตร ?> โค้ด
+
+# ── Brands and tech terms (examples: remove "# " to enable) ───
+# Wipe Coding => Vibe Coding
+# Wipe Code => Vibe Code
+# วายโพดิง => Vibe Coding
+# Tiny FM => TinyFn
+# พร้อม Pay => PromptPay
+# ไฮเปอร์เฟรม => HyperFrames
+
+# ── Your project ──────────────────────────────────────────────

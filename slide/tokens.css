@@ -1,0 +1,24 @@
+/* Hallmark · theme: Terrazzo · tokens from usehallmark.com/themes/terrazzo, type scale re-cut for a 1920x1080 stage */
+:root {
+  color-scheme: light;
+  --color-paper: oklch(96% 0.009 82); --color-paper-2: oklch(92% 0.012 82); --color-paper-3: oklch(87.5% 0.014 80);
+  --color-plate: oklch(99.5% 0.003 82);
+  --color-ink: oklch(16% 0.006 60); --color-ink-2: oklch(27% 0.006 60); --color-muted: oklch(46% 0.01 60);
+  --color-rule: oklch(81% 0.012 80);
+  --color-accent: oklch(53% 0.15 38); --color-accent-soft: oklch(91% 0.035 45); --color-focus: oklch(50% 0.16 38);
+  --color-accent-on-ink: color-mix(in oklab, var(--color-accent) 65%, var(--color-paper));
+
+  --font-display: "Syne", "Anuphan", ui-sans-serif, sans-serif;
+  --font-body: "Onest", "Anuphan", ui-sans-serif, sans-serif;
+  --font-outlier: "JetBrains Mono", "Anuphan", ui-monospace, monospace;
+
+  --text-xs: 24px; --text-sm: 28px; --text-md: 32px; --text-lg: 40px; --text-xl: 56px; --text-section: 72px; --text-display: 108px;
+
+  --space-2xs: 8px; --space-xs: 12px; --space-sm: 20px; --space-md: 28px; --space-lg: 40px; --space-xl: 64px; --space-2xl: 96px;
+  --rule-hair: 2px; --rule-bar: 4px;
+  --radius-card: 0;
+  --shadow-card: 16px 16px 0 var(--color-paper-3);
+  --tracking-display: -0.025em;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-short: 220ms; --dur-long: 420ms;
+}

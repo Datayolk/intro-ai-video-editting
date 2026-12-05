@@ -1,0 +1,16 @@
+- main [ref=e2]:
+  - generic [ref=e3]:
+    - heading "คน 2 แบบ" [level=2] [ref=e4]
+    - generic [ref=e5]:
+      - generic [ref=e6]:
+        - generic [ref=e7]: แบบที่ 1
+        - paragraph [ref=e8]: “AI มันทำยาก”
+        - paragraph [ref=e9]: เริ่มยังไงดี ?
+      - generic [ref=e10]:
+        - generic [ref=e11]: แบบที่ 2
+        - paragraph [ref=e12]: “AI มันยังไม่สวย”
+        - paragraph [ref=e13]: ต่อยอดจากทักษะที่เรามียังไง ?
+  - navigation "Slide controls" [ref=e14]:
+    - button "Previous" [ref=e15] [cursor=pointer]: ←
+    - generic [ref=e18]: 2/17
+    - button "Next" [ref=e19] [cursor=pointer]: →

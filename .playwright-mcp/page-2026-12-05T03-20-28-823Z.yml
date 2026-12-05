@@ -1,0 +1,27 @@
+- main [ref=e2]:
+  - generic [ref=e3]:
+    - heading "มี VDO อันไหนที่ไม่ใช้ AI ทำบ้าง?" [level=2] [ref=e4]
+    - generic [ref=e5]:
+      - generic [ref=e6]:
+        - figure "@warodomdotcom" [ref=e7]:
+          - button "เปิดเสียง" [ref=e10] [cursor=pointer]
+        - figure "IG @peterpan.oun" [ref=e13]:
+          - button "เปิดเสียง" [ref=e16] [cursor=pointer]
+        - figure "@promptkub" [ref=e19]:
+          - button "เปิดเสียง" [ref=e22] [cursor=pointer]
+        - figure "Fox-Funnels" [ref=e25]:
+          - button "เปิดเสียง" [ref=e28] [cursor=pointer]
+        - figure "@warodomdotcom" [ref=e31]:
+          - button "เปิดเสียง" [ref=e34] [cursor=pointer]
+        - figure "Bologu" [ref=e37]:
+          - button "เปิดเสียง" [ref=e40] [cursor=pointer]
+        - figure "Fox-Funnels" [ref=e43]:
+          - button "เปิดเสียง" [ref=e46] [cursor=pointer]
+      - generic [ref=e49]:
+        - figure "Higgsfield" [ref=e50]:
+          - button "เปิดเสียง" [ref=e53] [cursor=pointer]
+        - figure "Higgsfield" [ref=e56]:
+          - button "เปิดเสียง" [ref=e59] [cursor=pointer]
+  - navigation "Slide controls" [ref=e62]:
+    - generic [ref=e65]: 1/17
+    - button "Next" [ref=e66] [cursor=pointer]: →

@@ -1,0 +1,453 @@
+- generic [ref=f5e11]:
+  - generic [ref=f5e13]:
+    - link [ref=f5e16] [cursor=pointer]:
+      - /url: /
+      - img "Instagram" [ref=f5e19]
+    - generic [ref=f5e30]:
+      - link "Log In" [ref=f5e32] [cursor=pointer]:
+        - /url: /accounts/login/?next=%2Fp%2FDf4dalSkqET%2F&source=desktop_nav
+      - link "Sign Up" [ref=f5e34] [cursor=pointer]:
+        - /url: /accounts/emailsignup/
+  - main [ref=f5e35]:
+    - dialog "Never miss a post from datayolk.official" [ref=f5e40]:
+      - generic [ref=f5e41]:
+        - button [ref=f5e43] [cursor=pointer]:
+          - img "Close" [ref=f5e45]
+        - generic [ref=f5e49]:
+          - generic [ref=f5e50]:
+            - link [ref=f5e52] [cursor=pointer]:
+              - img "datayolk.official's profile picture" [ref=f5e53]
+            - generic [ref=f5e55]:
+              - generic [ref=f5e56]: Never miss a post from datayolk.official
+              - generic [ref=f5e57]: Sign up for Instagram to stay in the loop.
+              - generic [ref=f5e60]:
+                - text: By continuing, you agree to Instagram's
+                - link "Terms of Use" [ref=f5e61] [cursor=pointer]:
+                  - /url: https://help.instagram.com/581066165581870/?locale=en_US
+                - text: and
+                - link "Privacy Policy" [ref=f5e62] [cursor=pointer]:
+                  - /url: https://privacycenter.instagram.com/policy/
+                - text: .
+          - generic [ref=f5e63]:
+            - link "Sign up" [ref=f5e66] [cursor=pointer]:
+              - /url: /accounts/emailsignup/
+            - link "Log in" [ref=f5e69] [cursor=pointer]:
+              - /url: /accounts/login/?source=desktop_dynamic_landing_dialog
+    - generic [ref=f5e70]:
+      - generic [ref=f5e72]:
+        - group "Video player" [ref=f5e90]:
+          - slider "Adjust volume" [ref=f5e91]:
+            - button [ref=f5e93] [cursor=pointer]:
+              - img "Audio is muted" [ref=f5e94]
+        - generic [ref=f5e97]:
+          - generic [ref=f5e99]:
+            - generic [ref=f5e101]:
+              - link [ref=f5e102]:
+                - img "peter.oun's profile picture" [ref=f5e103]
+              - link [ref=f5e106]:
+                - img "datayolk.official's profile picture" [ref=f5e107]
+            - generic [ref=f5e109]:
+              - generic [ref=f5e111]:
+                - link "datayolk.official" [ref=f5e112] [cursor=pointer]:
+                  - /url: /datayolk.official/
+                - text: and
+                - link "peter.oun" [ref=f5e116] [cursor=pointer]:
+                  - /url: /peter.oun/
+              - link "Original audio" [ref=f5e124] [cursor=pointer]:
+                - /url: /reels/audio/40143447175301784/
+            - button [ref=f5e130] [cursor=pointer]:
+              - img "More options" [ref=f5e133]
+          - separator [ref=f5e137]
+          - generic [ref=f5e139]:
+            - generic [ref=f5e141]:
+              - link [ref=f5e143] [cursor=pointer]:
+                - /url: /datayolk.official/
+                - img "datayolk.official's profile picture" [ref=f5e144]
+              - generic [ref=f5e148]:
+                - generic [ref=f5e149]:
+                  - link "datayolk.official Verified" [ref=f5e150] [cursor=pointer]:
+                    - /url: /datayolk.official/
+                    - generic [ref=f5e152]:
+                      - generic [ref=f5e153]: datayolk.official
+                      - img "Verified" [ref=f5e155]
+                  - time [ref=f5e158]: 2w
+                - generic [ref=f5e159]:
+                  - text: "คอมเม้นท์ \"display-calendar\" แล้วผมจะส่งไกด์ฉบับเต็มให้ใน DMDIY สร้างจอแสดงผล Google Calendar ด้วย Claude ทำได้เองในงบหลักร้อยหมายเหตุ: คอมต้องเปิดทิ้งไว้ เพราะเป็นตัวอ่านข้อมูล Google Calendar แล้วส่งภาพไปอัปเดตบนจอ"
+                  - link "#MiniDisplay" [ref=f5e160] [cursor=pointer]:
+                    - /url: /explore/tags/minidisplay/
+                  - link "#GoogleCalendar" [ref=f5e161] [cursor=pointer]:
+                    - /url: /explore/tags/googlecalendar/
+                  - link "#VibeCoding" [ref=f5e162] [cursor=pointer]:
+                    - /url: /explore/tags/vibecoding/
+                  - link "#ClaudeCode" [ref=f5e163] [cursor=pointer]:
+                    - /url: /explore/tags/claudecode/
+                  - link "#AI" [ref=f5e164] [cursor=pointer]:
+                    - /url: /explore/tags/ai/
+                  - link "#DIY" [ref=f5e165] [cursor=pointer]:
+                    - /url: /explore/tags/diy/
+                  - link "#SmartClockPro" [ref=f5e166] [cursor=pointer]:
+                    - /url: /explore/tags/smartclockpro/
+            - button [ref=f5e168] [cursor=pointer]:
+              - img "Load more comments" [ref=f5e170]
+            - generic [ref=f5e172]:
+              - generic [ref=f5e175]:
+                - link [ref=f5e177] [cursor=pointer]:
+                  - /url: /peter.oun/
+                  - img "peter.oun's profile picture" [ref=f5e178]
+                - generic [ref=f5e180]:
+                  - generic [ref=f5e182]:
+                    - generic [ref=f5e183]:
+                      - link "peter.oun" [ref=f5e185] [cursor=pointer]:
+                        - /url: /peter.oun/
+                      - link [ref=f5e190] [cursor=pointer]:
+                        - /url: /p/Df4dalSkqET/c/18153115180563108/
+                        - time [ref=f5e191]: 1w
+                    - generic [ref=f5e192]: display-calendar
+                  - generic [ref=f5e194]:
+                    - button "Like" [ref=f5e195] [cursor=pointer]
+                    - button "Reply" [ref=f5e197] [cursor=pointer]
+              - generic [ref=f5e202]:
+                - link [ref=f5e204] [cursor=pointer]:
+                  - /url: /ultrayimza/
+                  - img "ultrayimza's profile picture" [ref=f5e205]
+                - generic [ref=f5e207]:
+                  - generic [ref=f5e209]:
+                    - generic [ref=f5e210]:
+                      - link "ultrayimza" [ref=f5e212] [cursor=pointer]:
+                        - /url: /ultrayimza/
+                      - link [ref=f5e217] [cursor=pointer]:
+                        - /url: /p/Df4dalSkqET/c/18123340861947309/
+                        - time [ref=f5e218]: 2w
+                    - generic [ref=f5e219]: Display-calendar
+                  - generic [ref=f5e221]:
+                    - button "Like" [ref=f5e222] [cursor=pointer]
+                    - button "Reply" [ref=f5e224] [cursor=pointer]
+              - generic [ref=f5e229]:
+                - link [ref=f5e231] [cursor=pointer]:
+                  - /url: /a_iss_l/
+                  - img "a_iss_l's profile picture" [ref=f5e232]
+                - generic [ref=f5e234]:
+                  - generic [ref=f5e236]:
+                    - generic [ref=f5e237]:
+                      - link "a_iss_l" [ref=f5e239] [cursor=pointer]:
+                        - /url: /a_iss_l/
+                      - link [ref=f5e244] [cursor=pointer]:
+                        - /url: /p/Df4dalSkqET/c/18063866768803758/
+                        - time [ref=f5e245]: 2w
+                    - generic [ref=f5e246]: Display-calendar
+                  - generic [ref=f5e248]:
+                    - button "Like" [ref=f5e249] [cursor=pointer]
+                    - button "Reply" [ref=f5e251] [cursor=pointer]
+              - generic [ref=f5e256]:
+                - link [ref=f5e258] [cursor=pointer]:
+                  - /url: /the_folkz/
+                  - img "the_folkz's profile picture" [ref=f5e259]
+                - generic [ref=f5e261]:
+                  - generic [ref=f5e263]:
+                    - generic [ref=f5e264]:
+                      - link "the_folkz" [ref=f5e266] [cursor=pointer]:
+                        - /url: /the_folkz/
+                      - link [ref=f5e271] [cursor=pointer]:
+                        - /url: /p/Df4dalSkqET/c/18015301865992594/
+                        - time [ref=f5e272]: 2w
+                    - generic [ref=f5e273]: Display-calendar
+                  - generic [ref=f5e275]:
+                    - button "Like" [ref=f5e276] [cursor=pointer]
+                    - button "Reply" [ref=f5e278] [cursor=pointer]
+              - generic [ref=f5e283]:
+                - link [ref=f5e285] [cursor=pointer]:
+                  - /url: /the_folkz/
+                  - img "the_folkz's profile picture" [ref=f5e286]
+                - generic [ref=f5e288]:
+                  - generic [ref=f5e290]:
+                    - generic [ref=f5e291]:
+                      - link "the_folkz" [ref=f5e293] [cursor=pointer]:
+                        - /url: /the_folkz/
+                      - link [ref=f5e298] [cursor=pointer]:
+                        - /url: /p/Df4dalSkqET/c/18639111226065043/
+                        - time [ref=f5e299]: 2w
+                    - generic [ref=f5e300]: Display calendar
+                  - generic [ref=f5e302]:
+                    - button "Like" [ref=f5e303] [cursor=pointer]
+                    - button "Reply" [ref=f5e305] [cursor=pointer]
+              - generic [ref=f5e310]:
+                - link [ref=f5e312] [cursor=pointer]:
+                  - /url: /trm_mm_/
+                  - img "trm_mm_'s profile picture" [ref=f5e313]
+                - generic [ref=f5e315]:
+                  - generic [ref=f5e317]:
+                    - generic [ref=f5e318]:
+                      - link "trm_mm_" [ref=f5e320] [cursor=pointer]:
+                        - /url: /trm_mm_/
+                      - link [ref=f5e325] [cursor=pointer]:
+                        - /url: /p/Df4dalSkqET/c/18024707879939747/
+                        - time [ref=f5e326]: 2w
+                    - generic [ref=f5e327]: Display-calendar
+                  - generic [ref=f5e329]:
+                    - button "Like" [ref=f5e330] [cursor=pointer]
+                    - button "Reply" [ref=f5e332] [cursor=pointer]
+              - generic [ref=f5e337]:
+                - link [ref=f5e339] [cursor=pointer]:
+                  - /url: /i_noom/
+                  - img "i_noom's profile picture" [ref=f5e340]
+                - generic [ref=f5e342]:
+                  - generic [ref=f5e344]:
+                    - generic [ref=f5e345]:
+                      - link "i_noom" [ref=f5e347] [cursor=pointer]:
+                        - /url: /i_noom/
+                      - link [ref=f5e352] [cursor=pointer]:
+                        - /url: /p/Df4dalSkqET/c/18096488939682888/
+                        - time [ref=f5e353]: 2w
+                    - generic [ref=f5e354]: Display-calender
+                  - generic [ref=f5e356]:
+                    - button "1 like" [ref=f5e357] [cursor=pointer]
+                    - button "Reply" [ref=f5e360] [cursor=pointer]
+              - generic [ref=f5e365]:
+                - link [ref=f5e367] [cursor=pointer]:
+                  - /url: /suar72/
+                  - img "suar72's profile picture" [ref=f5e368]
+                - generic [ref=f5e370]:
+                  - generic [ref=f5e372]:
+                    - generic [ref=f5e373]:
+                      - link "suar72" [ref=f5e375] [cursor=pointer]:
+                        - /url: /suar72/
+                      - link [ref=f5e380] [cursor=pointer]:
+                        - /url: /p/Df4dalSkqET/c/18191353636409394/
+                        - time [ref=f5e381]: 2w
+                    - generic [ref=f5e382]: Display-calendar
+                  - generic [ref=f5e384]:
+                    - button "2 likes" [ref=f5e385] [cursor=pointer]
+                    - button "Reply" [ref=f5e388] [cursor=pointer]
+              - generic [ref=f5e393]:
+                - link [ref=f5e395] [cursor=pointer]:
+                  - /url: /nook.kkm/
+                  - img "nook.kkm's profile picture" [ref=f5e396]
+                - generic [ref=f5e398]:
+                  - generic [ref=f5e400]:
+                    - generic [ref=f5e401]:
+                      - link "nook.kkm" [ref=f5e403] [cursor=pointer]:
+                        - /url: /nook.kkm/
+                      - link [ref=f5e408] [cursor=pointer]:
+                        - /url: /p/Df4dalSkqET/c/18375017986300963/
+                        - time [ref=f5e409]: 2w
+                    - generic [ref=f5e410]: Display-calendar
+                  - generic [ref=f5e412]:
+                    - button "2 likes" [ref=f5e413] [cursor=pointer]
+                    - button "Reply" [ref=f5e416] [cursor=pointer]
+              - generic [ref=f5e421]:
+                - link [ref=f5e423] [cursor=pointer]:
+                  - /url: /johnnyjoin/
+                  - img "johnnyjoin's profile picture" [ref=f5e424]
+                - generic [ref=f5e426]:
+                  - generic [ref=f5e428]:
+                    - generic [ref=f5e429]:
+                      - link "johnnyjoin" [ref=f5e431] [cursor=pointer]:
+                        - /url: /johnnyjoin/
+                      - link [ref=f5e436] [cursor=pointer]:
+                        - /url: /p/Df4dalSkqET/c/18203215318352486/
+                        - time [ref=f5e437]: 2w
+                    - generic [ref=f5e438]: Display-calendar
+                  - generic [ref=f5e440]:
+                    - button "2 likes" [ref=f5e441] [cursor=pointer]
+                    - button "Reply" [ref=f5e444] [cursor=pointer]
+          - generic [ref=f5e447]:
+            - generic [ref=f5e448]:
+              - generic [ref=f5e449]:
+                - button [ref=f5e452] [cursor=pointer]:
+                  - img "Like" [ref=f5e455]
+                - button "63" [ref=f5e457] [cursor=pointer]
+                - button [ref=f5e459] [cursor=pointer]:
+                  - img "Comment" [ref=f5e461]
+                - button "19" [ref=f5e463] [cursor=pointer]
+                - button [ref=f5e464] [cursor=pointer]:
+                  - img "Share" [ref=f5e465]
+              - button [ref=f5e469] [cursor=pointer]:
+                - img "Save" [ref=f5e471]
+            - link [ref=f5e475] [cursor=pointer]:
+              - /url: /datayolk.official/reel/Df4dalSkqET/
+              - time [ref=f5e477]: November 18
+          - generic [ref=f5e482]:
+            - link "Log in" [ref=f5e483] [cursor=pointer]:
+              - /url: /accounts/login/?next=%2Fp%2FDf4dalSkqET%2F&source=post_comment_input
+            - text: to like or comment.
+      - separator [ref=f5e485]
+      - generic [ref=f5e486]:
+        - generic [ref=f5e488]:
+          - text: More posts from
+          - link "datayolk.official" [ref=f5e489] [cursor=pointer]:
+            - /url: /datayolk.official/
+        - generic [ref=f5e492]:
+          - generic [ref=f5e493]:
+            - link [ref=f5e495] [cursor=pointer]:
+              - /url: /datayolk.official/reel/DemE8gbDMPG/
+              - img "Video by Datayolk on October 17, 2026. May be a meme of text." [ref=f5e498]
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - img "Clip"
+            - link [ref=f5e501] [cursor=pointer]:
+              - /url: /datayolk.official/reel/Da7a5wSjCpg/
+              - img "Video by Datayolk on July 18, 2026." [ref=f5e504]
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - img "Clip"
+            - link [ref=f5e507] [cursor=pointer]:
+              - /url: /datayolk.official/reel/DgHM6FeFECb/
+              - img "Video by Datayolk on November 23, 2026. May be a meme of one or more people and text." [ref=f5e510]
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - img "Clip"
+          - generic [ref=f5e512]:
+            - link [ref=f5e514] [cursor=pointer]:
+              - /url: /datayolk.official/reel/DgANTRyil-0/
+              - img "Video by Datayolk on November 21, 2026. May be an image of sharpener, pie, timer and text." [ref=f5e517]
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - img "Clip"
+            - link [ref=f5e520] [cursor=pointer]:
+              - /url: /datayolk.official/reel/DfuKA3cE4d5/
+              - img "Video by Datayolk on November 14, 2026. May be a meme of text." [ref=f5e523]
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - img "Clip"
+            - link [ref=f5e526] [cursor=pointer]:
+              - /url: /datayolk.official/reel/DfKG9YlDRhF/
+              - img "Video by Datayolk on October 31, 2026. May be a meme of text." [ref=f5e529]
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - img "Clip"
+          - generic [ref=f5e531]:
+            - link [ref=f5e533] [cursor=pointer]:
+              - /url: /datayolk.official/reel/Dd9Ey9Ql0gO/
+              - img "Video by Datayolk on October 01, 2026. May be a Twitter screenshot of one or more people, hair, magazine and text." [ref=f5e536]
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - img "Clip"
+            - link [ref=f5e539] [cursor=pointer]:
+              - /url: /datayolk.official/reel/DcivX8zCnOw/
+              - img "Video by Datayolk on August 27, 2026." [ref=f5e542]
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - img "Clip"
+            - link [ref=f5e545] [cursor=pointer]:
+              - /url: /datayolk.official/reel/Db7XzYyAKz7/
+              - img "Video by Datayolk on August 11, 2026." [ref=f5e548]
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - img "Clip"
+        - generic [ref=f5e550]:
+          - link "See more posts" [ref=f5e552] [cursor=pointer]:
+            - /url: /datayolk.official/
+          - separator [ref=f5e554]
+  - contentinfo [ref=f5e555]:
+    - generic [ref=f5e556]:
+      - generic [ref=f5e558]:
+        - link "Meta" [ref=f5e560] [cursor=pointer]:
+          - /url: https://about.meta.com/
+        - link "About" [ref=f5e563] [cursor=pointer]:
+          - /url: https://about.instagram.com/
+        - link "Blog" [ref=f5e566] [cursor=pointer]:
+          - /url: https://about.instagram.com/blog/
+        - link "Jobs" [ref=f5e569] [cursor=pointer]:
+          - /url: https://about.instagram.com/about-us/careers
+        - link "Help" [ref=f5e572] [cursor=pointer]:
+          - /url: https://help.instagram.com/
+        - link "API" [ref=f5e575] [cursor=pointer]:
+          - /url: https://developers.facebook.com/docs/instagram
+        - link "Privacy" [ref=f5e578] [cursor=pointer]:
+          - /url: /legal/privacy/
+        - link "Terms" [ref=f5e581] [cursor=pointer]:
+          - /url: /legal/terms/
+        - link "Locations" [ref=f5e584] [cursor=pointer]:
+          - /url: /explore/locations/
+        - link "Popular" [ref=f5e587] [cursor=pointer]:
+          - /url: /popular/
+        - link "Instagram Lite" [ref=f5e590] [cursor=pointer]:
+          - /url: /web/lite/
+        - link "Meta AI" [ref=f5e593] [cursor=pointer]:
+          - /url: https://www.meta.ai/?utm_source=foa_web_footer
+        - link "Muse" [ref=f5e596] [cursor=pointer]:
+          - /url: https://muse.ai/
+        - link "Threads" [ref=f5e599] [cursor=pointer]:
+          - /url: https://www.threads.com/
+        - link "Contact Uploading & Non-Users" [ref=f5e602] [cursor=pointer]:
+          - /url: https://www.facebook.com/help/instagram/261704639352628
+        - link "Meta Verified" [ref=f5e605] [cursor=pointer]:
+          - /url: /accounts/meta_verified/?entrypoint=web_footer
+      - generic [ref=f5e607]:
+        - generic [ref=f5e608] [cursor=pointer]:
+          - generic [ref=f5e609]:
+            - generic [ref=f5e610]: English
+            - img "Down chevron icon" [ref=f5e613]
+          - combobox "Switch Display Language" [ref=f5e615]:
+            - option "Afrikaans"
+            - option "العربية"
+            - option "Čeština"
+            - option "Dansk"
+            - option "Deutsch"
+            - option "Ελληνικά"
+            - option "English" [selected]
+            - option "English (UK)"
+            - option "Español (España)"
+            - option "Español"
+            - option "فارسی"
+            - option "Suomi"
+            - option "Français"
+            - option "עברית"
+            - option "Bahasa Indonesia"
+            - option "Italiano"
+            - option "日本語"
+            - option "한국어"
+            - option "Bahasa Melayu"
+            - option "Norsk"
+            - option "Nederlands"
+            - option "Polski"
+            - option "Português (Brasil)"
+            - option "Português (Portugal)"
+            - option "Русский"
+            - option "Svenska"
+            - option "ภาษาไทย"
+            - option "Filipino"
+            - option "Türkçe"
+            - option "中文(简体)"
+            - option "中文(台灣)"
+            - option "বাংলা"
+            - option "ગુજરાતી"
+            - option "हिन्दी"
+            - option "Hrvatski"
+            - option "Magyar"
+            - option "ಕನ್ನಡ"
+            - option "മലയാളം"
+            - option "मराठी"
+            - option "नेपाली"
+            - option "ਪੰਜਾਬੀ"
+            - option "සිංහල"
+            - option "Slovenčina"
+            - option "தமிழ்"
+            - option "తెలుగు"
+            - option "اردو"
+            - option "Tiếng Việt"
+            - option "中文(香港)"
+            - option "Български"
+            - option "Français (Canada)"
+            - option "Română"
+            - option "Српски"
+            - option "Українська"
+        - generic [ref=f5e616]: © 2026 Instagram from Meta
