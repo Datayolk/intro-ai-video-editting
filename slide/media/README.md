@@ -5,15 +5,13 @@ Drop files here with these names. A slide shows its placeholder label until the 
 | File | Slide |
 | --- | --- |
 | hook-*.mp4 | 1 video wall (13 clips, list in deck.js; hook-ai-1, hook-ai-2 not shown) |
-| scene-1-tool.mp4 | 5 Screen Studio (hero video from screen.studio) |
-| scene-2-tool.mp4 | 6 CapCut (two feature videos from capcut.com) |
-| scene-ai-tool.svg | 7 AI in CapCut (drawn for this deck) |
-| scene-3-tool.mp4 | 8 Hyperframe (recording of hyperframes.heygen.com) |
+| scene-1-tool.mp4 | 5 Screen Studio (editor frame and hero video from screen.studio, composited into one clip) |
+| scene-2-tool.mp4 | 6 CapCut (own screen recording of the CapCut desktop app, cropped to the window from `capcut-record.mov`) |
+| scene-3-tool.mp4 | 8 Hyperframe (screen recording of HyperFrames Studio running locally on the swiss-grid example) |
 | hyperframe-catalog.mp4 | 9 (screen recording of the catalog; the "copied prompt" box is an overlay added during recording) |
 | hook-motion-1 to 5 | 13 Vector based gallery |
 | hook-ai-2 to 5, type-generated.mp4 | 14 Raster based gallery |
-| qr-repo.png | 16 Demo (generated, Github repository) |
-| qr-instagram.png, qr-facebook.png | 17 (generated) |
+| demo-hands.jpg | 16 Demo (Unsplash photo 1680783954745-3249be59e527, links to repository) |
 
 Controls: keyboard arrows or the on-screen arrow buttons to move, F fullscreen, H hide controls. Print to PDF gives one 1920x1080 page per slide.
 
@@ -25,10 +23,8 @@ Links also show inside each empty slot.
 | --- | --- |
 | scene-1-tool.mp4 | [screen.studio](https://screen.studio/) |
 | scene-2-tool.mp4 | [capcut.com](https://www.capcut.com/) |
-| scene-ai-tool.svg | [Google AI Studio](https://aistudio.google.com/) |
 | scene-3-tool.mp4 | [Claude Code](https://claude.com/product/claude-code) · [Hyperframes](https://github.com/heygen-com/hyperframes) |
 | hyperframe-catalog.png | [Hyperframes Catalog](https://hyperframes.heygen.com/catalog) · [Hyperframes](https://github.com/heygen-com/hyperframes) |
-| qr-repo.png | [Node.js](https://nodejs.org/en/download) · [FFmpeg](https://ffmpeg.org/download.html) · [Python 3](https://www.python.org/downloads/) · [Claude Code](https://claude.com/product/claude-code) |
 
 ## Downloaded clips
 
@@ -56,4 +52,4 @@ Trimmed copies for the talk. They belong to their creators: credit them, and ask
 
 `icons/` holds animated icons from [oreo-design/doodle-icons](https://github.com/oreo-design/doodle-icons) (MIT, see `icons/LICENSE`).
 
-The scene-1, scene-2 and scene-3 videos belong to Screen Studio, CapCut and HeyGen: credit them, and ask before publishing.
+The scene-1 video belongs to Screen Studio; scene-3 shows HeyGen's HyperFrames interface and example: credit them, and ask before publishing.
