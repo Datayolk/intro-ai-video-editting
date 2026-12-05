@@ -499,6 +499,5 @@
 | ⭐ `top-gaming_glitter-level-up-cute.mp3` | 2.3 | glitter / level up — ได้รางวัล/อัปเลเวล · **Top Hit** |
 | ⭐ `top-gaming_low-drop-cartoon.mp3` | 1.3 | low drop การ์ตูน — พลาด/ล้ม/fail · **Top Hit** |
 
-## ค้างทำ
-- ไฟล์ว่าง 16 ไฟล์ (`Hits/05–14`, `Moments/*`, `Paper Sound Effects/*`) ลบแล้ว — โหลด pack ใหม่ถ้าต้องการ
-- Note ส่วนใหญ่เดาจากชื่อ/ความยาว — แก้เมื่อฟังจริง
+## Reference
+[How to Use Claude to Edit and Create AI Videos (End-to-End)](https://www.youtube.com/watch?v=R9o0YiA4Bsg)
