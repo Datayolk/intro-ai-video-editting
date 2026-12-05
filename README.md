@@ -139,13 +139,20 @@ python3 .agents/skills/transcribe-srt/scripts/transcribe.py assets/footage/clip.
 open slide/index.html
 ```
 
-เลื่อนด้วยปุ่มลูกศร, space หรือคลิก กด `F` เต็มจอ กด `H` ซ่อนปุ่ม บางสไลด์รอไฟล์ภาพหรือวิดีโอ ดูชื่อไฟล์ใน [slide/media/README.md](slide/media/README.md) ฟอนต์โหลดจาก Google Fonts จึงควรต่ออินเทอร์เน็ต
+เลื่อนด้วยปุ่มลูกศรบนคีย์บอร์ดหรือปุ่มลูกศรบนจอ กด `F` เต็มจอ กด `H` ซ่อนปุ่ม บางสไลด์รอไฟล์ภาพหรือวิดีโอ ดูชื่อไฟล์ใน [slide/media/README.md](slide/media/README.md) ฟอนต์โหลดจาก Google Fonts จึงควรต่ออินเทอร์เน็ต
 
 ## ข้อควรระวัง
 
 - **ความเป็นส่วนตัว**: การทำซับจะส่งเสียงไปที่ Gemini API ของ Google อย่าใช้กับคลิปลับโดยไม่ได้รับอนุญาต
 - **ค่าใช้จ่าย**: Gemini API และ AI agent อาจมีค่าใช้จ่ายตามบัญชีของคุณ
 - **ลิขสิทธิ์เสียง**: เพลงของ Kevin MacLeod ต้องใส่เครดิต (CC-BY) เสียงใน `11-meme-voice/` ต้องระวังลิขสิทธิ์ ดู [SFX-INDEX.md](assets/sfx/SFX-INDEX.md) ตรวจสิทธิ์การใช้งานก่อนเผยแพร่คลิปหรือแชร์โปรเจกต์นี้ต่อ
+
+## แหล่งอ้างอิง
+
+| อะไร | อยู่ที่ไหน | อ้างอิง |
+|---|---|---|
+| ฐานข้อมูล Hook 100 สูตร | [hook-database.md](.agents/skills/create-storyboard/references/hook-database.md) | [rediumvex/viral-hooks-skill](https://github.com/rediumvex/viral-hooks-skill/blob/main/hooks-database.md) (MIT, Copyright (c) 2026 Roman Knox) ซึ่งดัดแปลงต่อจาก [social-media-hooks-database](https://github.com/jakeolschewski/social-media-hooks-database) (MIT) |
+| เสียงประกอบและเพลง (SFX) | [SFX-INDEX.md](assets/sfx/SFX-INDEX.md) | [How to Use Claude to Edit and Create AI Videos (End-to-End)](https://www.youtube.com/watch?v=R9o0YiA4Bsg) |
 
 ## แก้ปัญหา
 

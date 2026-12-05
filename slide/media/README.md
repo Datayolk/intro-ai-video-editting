@@ -5,14 +5,14 @@ Drop files here with these names. A slide shows its placeholder label until the 
 | File | Slide |
 | --- | --- |
 | hook-*.mp4 | 1 video wall (13 clips, list in deck.js; hook-ai-1, hook-ai-2 not shown) |
-| scene-1-tool.png, scene-1-clip.mp4 | 5 Screen Studio |
-| scene-2-tool.png, scene-2-clip.mp4 | 6 CapCut |
-| scene-ai-tool.png, scene-ai-clip.mp4 | 7 AI in CapCut |
-| scene-3-tool.png, scene-3-clip.mp4 | 8 Hyperframe 100% |
+| scene-1-tool.mp4 | 5 Screen Studio (hero video from screen.studio) |
+| scene-2-tool.mp4 | 6 CapCut (two feature videos from capcut.com) |
+| scene-ai-tool.svg | 7 AI in CapCut (drawn for this deck) |
+| scene-3-tool.mp4 | 8 Hyperframe (recording of hyperframes.heygen.com) |
 | hyperframe-catalog.mp4 | 9 (screen recording of the catalog; the "copied prompt" box is an overlay added during recording) |
 | hook-motion-1 to 5 | 13 Vector based gallery |
 | hook-ai-2 to 5, type-generated.mp4 | 14 Raster based gallery |
-| qr-zip.png | 16 Demo |
+| qr-repo.png | 16 Demo (generated, Github repository) |
 | qr-instagram.png, qr-facebook.png | 17 (generated) |
 
 Controls: keyboard arrows or the on-screen arrow buttons to move, F fullscreen, H hide controls. Print to PDF gives one 1920x1080 page per slide.
@@ -23,12 +23,12 @@ Links also show inside each empty slot.
 
 | File | Links |
 | --- | --- |
-| scene-1-tool.png | [screen.studio](https://screen.studio/) |
-| scene-2-tool.png | [capcut.com](https://www.capcut.com/) |
-| scene-ai-tool.png | [Google AI Studio](https://aistudio.google.com/) |
-| scene-3-tool.png | [Claude Code](https://claude.com/product/claude-code) · [Hyperframes](https://github.com/heygen-com/hyperframes) |
+| scene-1-tool.mp4 | [screen.studio](https://screen.studio/) |
+| scene-2-tool.mp4 | [capcut.com](https://www.capcut.com/) |
+| scene-ai-tool.svg | [Google AI Studio](https://aistudio.google.com/) |
+| scene-3-tool.mp4 | [Claude Code](https://claude.com/product/claude-code) · [Hyperframes](https://github.com/heygen-com/hyperframes) |
 | hyperframe-catalog.png | [Hyperframes Catalog](https://hyperframes.heygen.com/catalog) · [Hyperframes](https://github.com/heygen-com/hyperframes) |
-| qr-zip.png | [Node.js](https://nodejs.org/en/download) · [FFmpeg](https://ffmpeg.org/download.html) · [Claude Code](https://claude.com/product/claude-code) |
+| qr-repo.png | [Node.js](https://nodejs.org/en/download) · [FFmpeg](https://ffmpeg.org/download.html) · [Python 3](https://www.python.org/downloads/) · [Claude Code](https://claude.com/product/claude-code) |
 
 ## Downloaded clips
 
@@ -55,3 +55,5 @@ Trimmed copies for the talk. They belong to their creators: credit them, and ask
 ## Icons
 
 `icons/` holds animated icons from [oreo-design/doodle-icons](https://github.com/oreo-design/doodle-icons) (MIT, see `icons/LICENSE`).
+
+The scene-1, scene-2 and scene-3 videos belong to Screen Studio, CapCut and HeyGen: credit them, and ask before publishing.

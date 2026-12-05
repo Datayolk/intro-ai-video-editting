@@ -1,0 +1,54 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1280 720'>
+<rect width='1280' height='720' fill='#fdfcfa'/>
+<defs><marker id='a' viewBox='0 0 10 10' refX='7' refY='5' markerWidth='4' markerHeight='4' orient='auto'><path d='M0 0L10 5L0 10z' fill='#b04424'/></marker></defs>
+<rect x='70' y='80' width='320' height='280' fill='#ded7cd'/><rect x='60' y='70' width='320' height='280' fill='#fff' stroke='#0f0d0b' stroke-width='5'/>
+<rect x='93' y='165.0' width='9' height='40' rx='3' fill='#0f0d0b'/>
+<rect x='110' y='150.0' width='9' height='70' rx='3' fill='#0f0d0b'/>
+<rect x='127' y='135.0' width='9' height='100' rx='3' fill='#0f0d0b'/>
+<rect x='144' y='155.0' width='9' height='60' rx='3' fill='#0f0d0b'/>
+<rect x='161' y='140.0' width='9' height='90' rx='3' fill='#0f0d0b'/>
+<rect x='178' y='183.0' width='9' height='4' rx='3' fill='#b04424'/>
+<rect x='195' y='183.0' width='9' height='4' rx='3' fill='#b04424'/>
+<rect x='212' y='183.0' width='9' height='4' rx='3' fill='#b04424'/>
+<rect x='229' y='183.0' width='9' height='4' rx='3' fill='#b04424'/>
+<rect x='246' y='183.0' width='9' height='4' rx='3' fill='#b04424'/>
+<rect x='263' y='157.5' width='9' height='55' rx='3' fill='#0f0d0b'/>
+<rect x='280' y='147.5' width='9' height='75' rx='3' fill='#0f0d0b'/>
+<rect x='297' y='162.5' width='9' height='45' rx='3' fill='#0f0d0b'/>
+<rect x='314' y='142.5' width='9' height='85' rx='3' fill='#0f0d0b'/>
+<rect x='331' y='152.5' width='9' height='65' rx='3' fill='#0f0d0b'/>
+<text x='220' y='290' text-anchor='middle' font-family='Anuphan, Onest, sans-serif' font-size='34' font-weight='600' fill='#0f0d0b'>คลิปดิบ</text>
+<text x='220' y='330' text-anchor='middle' font-family='Anuphan, Onest, sans-serif' font-size='26' font-weight='500' fill='#5b554e'>มีช่วงเงียบ</text>
+<rect x='490' y='80' width='320' height='280' fill='#ded7cd'/><rect x='480' y='70' width='320' height='280' fill='#fff' stroke='#0f0d0b' stroke-width='5'/>
+<rect x='555' y='165.0' width='9' height='40' rx='3' fill='#0f0d0b'/>
+<rect x='572' y='150.0' width='9' height='70' rx='3' fill='#0f0d0b'/>
+<rect x='589' y='135.0' width='9' height='100' rx='3' fill='#0f0d0b'/>
+<rect x='606' y='155.0' width='9' height='60' rx='3' fill='#0f0d0b'/>
+<rect x='623' y='140.0' width='9' height='90' rx='3' fill='#0f0d0b'/>
+<rect x='640' y='160.0' width='9' height='50' rx='3' fill='#0f0d0b'/>
+<rect x='657' y='145.0' width='9' height='80' rx='3' fill='#0f0d0b'/>
+<rect x='674' y='155.0' width='9' height='60' rx='3' fill='#0f0d0b'/>
+<rect x='691' y='150.0' width='9' height='70' rx='3' fill='#0f0d0b'/>
+<rect x='708' y='137.5' width='9' height='95' rx='3' fill='#0f0d0b'/>
+<text x='640' y='290' text-anchor='middle' font-family='Anuphan, Onest, sans-serif' font-size='34' font-weight='600' fill='#0f0d0b'>ตัดช่วงเงียบ</text>
+<text x='640' y='330' text-anchor='middle' font-family='Anuphan, Onest, sans-serif' font-size='26' font-weight='500' fill='#5b554e'>เกิน 2 วินาที</text>
+<rect x='910' y='80' width='320' height='280' fill='#ded7cd'/><rect x='900' y='70' width='320' height='280' fill='#0f0d0b' stroke='#0f0d0b' stroke-width='5'/>
+<path d='M1060 105C1068 160 1085 177 1140 185C1085 193 1068 210 1060 265C1052 210 1035 193 980 185C1035 177 1052 160 1060 105z' fill='#f4f1ea'/>
+<text x='1060' y='310' text-anchor='middle' font-family='Anuphan, Onest, sans-serif' font-size='32' font-weight='600' fill='#f4f1ea'>Gemini ถอดเสียง</text>
+<rect x='910' y='440' width='320' height='220' fill='#ded7cd'/><rect x='900' y='430' width='320' height='220' fill='#fff' stroke='#0f0d0b' stroke-width='5'/>
+<text x='1060' y='490' text-anchor='middle' font-family='Anuphan, Onest, sans-serif' font-size='36' font-weight='700' fill='#0f0d0b'>ไฟล์ .srt</text>
+<rect x='950' y='520' width='220' height='16' rx='4' fill='#c9c1b6'/>
+<rect x='950' y='556' width='170' height='16' rx='4' fill='#c9c1b6'/>
+<rect x='950' y='592' width='200' height='16' rx='4' fill='#c9c1b6'/>
+<rect x='190' y='440' width='520' height='220' fill='#ded7cd'/><rect x='180' y='430' width='520' height='220' fill='#fff' stroke='#0f0d0b' stroke-width='5'/>
+<rect x='215' y='462' width='450' height='90' fill='#0f0d0b'/><rect x='290' y='508' width='300' height='26' rx='4' fill='#f4f1ea'/>
+<rect x='215' y='566' width='120' height='22' fill='#b04424'/>
+<rect x='345' y='566' width='90' height='22' fill='#b04424'/>
+<rect x='445' y='566' width='150' height='22' fill='#b04424'/>
+<rect x='605' y='566' width='60' height='22' fill='#b04424'/>
+<text x='440' y='630' text-anchor='middle' font-family='Anuphan, Onest, sans-serif' font-size='34' font-weight='600' fill='#0f0d0b'>โยน .srt เข้า CapCut ตัดต่อ</text>
+<path d='M392 210L462 210' stroke='#b04424' stroke-width='7' marker-end='url(#a)' fill='none'/>
+<path d='M812 210L882 210' stroke='#b04424' stroke-width='7' marker-end='url(#a)' fill='none'/>
+<path d='M1060 362L1060 412' stroke='#b04424' stroke-width='7' marker-end='url(#a)' fill='none'/>
+<path d='M888 540L722 540' stroke='#b04424' stroke-width='7' marker-end='url(#a)' fill='none'/>
+</svg>

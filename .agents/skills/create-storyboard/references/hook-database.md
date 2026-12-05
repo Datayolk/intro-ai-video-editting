@@ -201,3 +201,5 @@ The two best hooks per video are usually from **different categories**. Mix one 
 ---
 
 *Adapted from [social-media-hooks-database](https://github.com/jakeolschewski/social-media-hooks-database) (MIT) plus 75+ patterns curated from viral short-form content across TikTok, Instagram, YouTube, LinkedIn, and X.*
+
+**Source:** [rediumvex/viral-hooks-skill, hooks-database.md](https://github.com/rediumvex/viral-hooks-skill/blob/main/hooks-database.md) (MIT, Copyright (c) 2026 Roman Knox).
