@@ -1,11 +1,11 @@
-/* Hallmark · theme: Terrazzo · tokens from usehallmark.com/themes/terrazzo, type scale re-cut for a 1920x1080 stage */
+/* Hallmark · theme: custom Cobalt pair (cool white + cobalt, anchor hue 264) · type and layout from Terrazzo, scale re-cut for a 1920x1080 stage */
 :root {
   color-scheme: light;
-  --color-paper: oklch(96% 0.009 82); --color-paper-2: oklch(92% 0.012 82); --color-paper-3: oklch(87.5% 0.014 80);
-  --color-plate: oklch(99.5% 0.003 82);
-  --color-ink: oklch(16% 0.006 60); --color-ink-2: oklch(27% 0.006 60); --color-muted: oklch(46% 0.01 60);
-  --color-rule: oklch(81% 0.012 80);
-  --color-accent: oklch(53% 0.15 38); --color-accent-soft: oklch(91% 0.035 45); --color-focus: oklch(50% 0.16 38);
+  --color-paper: oklch(97.5% 0.006 255); --color-paper-2: oklch(94% 0.012 255); --color-paper-3: oklch(89% 0.022 255);
+  --color-plate: oklch(100% 0 0);
+  --color-ink: oklch(19% 0.04 265); --color-ink-2: oklch(31% 0.04 265); --color-muted: oklch(47% 0.03 262);
+  --color-rule: oklch(83% 0.02 258);
+  --color-accent: oklch(49% 0.22 264); --color-accent-soft: oklch(92% 0.045 258); --color-focus: oklch(49% 0.22 264);
   --color-accent-on-ink: color-mix(in oklab, var(--color-accent) 65%, var(--color-paper));
 
   --font-display: "Syne", "Anuphan", ui-sans-serif, sans-serif;

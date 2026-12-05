@@ -1,4 +1,4 @@
-/* Hallmark · macrostructure: custom "Sample Drawer" deck · genre: modern-minimal · theme: Terrazzo (by request) · tone: utilitarian · anchor hue: 38 */
+/* Hallmark · macrostructure: custom "Sample Drawer" deck · genre: modern-minimal · theme: custom Cobalt pair (by request) · tone: utilitarian · anchor hue: 264 */
 /* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 */
 @import url("./tokens.css");
 
@@ -47,7 +47,7 @@ h3 { font-size: var(--text-lg); font-weight: 600; line-height: 1.3; }
 .pic.shot .slot { flex: none; aspect-ratio: 16 / 9; }
 .pic.shot .slot img { object-fit: contain; background: var(--color-plate); }
 
-/* slide 7 pipeline figure. Hallmark · component: diagram · theme: Terrazzo · pre-emit critique: P4 H4 E4 S5 R4 V4 */
+/* slide 7 pipeline figure. Hallmark · component: diagram · theme: Cobalt pair · pre-emit critique: P4 H4 E4 S5 R4 V4 */
 .pipe { position: absolute; inset: 0; width: 100%; height: 100%; background: var(--color-plate); text-align: left; }
 .pipe .ink { fill: var(--color-ink); }
 .pipe .panel { fill: var(--color-ink); }
